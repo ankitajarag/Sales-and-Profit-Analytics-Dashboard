@@ -1,0 +1,1001 @@
+﻿Order_ID,Order_Date,Customer_ID,Product,Category,Quantity,Sales,Discount,Profit,Region,Payment_Mode,Customer_Segment,Month
+ORD10001,2024-05-01,CUST1211,Desk,Furniture,3,54411.32,0.15,7991.39,East,Debit Card,Consumer,2024-05
+ORD10002,2025-05-06,CUST1158,Smartwatch,Electronics,3,17143.51,0.0,4697.01,South,Cash on Delivery,Consumer,2025-05
+ORD10003,2024-02-28,CUST1170,Laptop,Electronics,5,278781.78,0.05,33661.74,West,Cash on Delivery,Small Business,2024-02
+ORD10004,2024-05-10,CUST1229,Dress,Clothing,4,12779.52,0.1,2089.23,East,Net Banking,Consumer,2024-05
+ORD10005,2024-12-11,CUST1053,Desk,Furniture,1,5791.02,0.2,994.2,South,Cash on Delivery,Small Business,2024-12
+ORD10006,2025-01-22,CUST1002,Desk,Furniture,3,43151.86,0.2,2664.89,South,Cash on Delivery,Corporate,2025-01
+ORD10007,2024-09-27,CUST1200,Vacuum Cleaner,Home & Kitchen,2,31591.29,0.05,7829.33,West,UPI,Corporate,2024-09
+ORD10008,2024-08-04,CUST1188,Bookshelf,Furniture,5,62388.43,0.05,14240.0,West,Net Banking,Consumer,2024-08
+ORD10009,2025-10-09,CUST1216,Dress,Clothing,1,1462.41,0.2,240.49,East,Debit Card,Consumer,2025-10
+ORD10010,2024-02-10,CUST1028,Bookshelf,Furniture,1,10573.28,0.1,2434.61,North,Cash on Delivery,Corporate,2024-02
+ORD10011,2025-06-30,CUST1193,Laptop,Electronics,5,215370.57,0.1,37153.9,East,Net Banking,Small Business,2025-06
+ORD10012,2025-01-27,CUST1207,Sneakers,Clothing,5,31784.7,0.1,6331.3,South,Credit Card,Consumer,2025-01
+ORD10013,2025-04-29,CUST1151,Coffee Maker,Home & Kitchen,1,3208.29,0.05,526.85,Central,Debit Card,Consumer,2025-04
+ORD10014,2025-11-12,CUST1045,Smartwatch,Electronics,3,64028.35,0.1,14156.26,North,Net Banking,Corporate,2025-11
+ORD10015,2025-04-17,CUST1231,Jeans,Clothing,3,4642.97,0.05,403.56,North,UPI,Consumer,2025-04
+ORD10016,2025-10-10,CUST1062,Dinner Set,Home & Kitchen,3,10317.39,0.0,1879.31,Central,UPI,Small Business,2025-10
+ORD10017,2024-08-20,CUST1180,Coffee Table,Furniture,3,24870.85,0.05,4134.98,North,UPI,Corporate,2024-08
+ORD10018,2024-03-21,CUST1187,Dinner Set,Home & Kitchen,2,5144.07,0.1,383.84,North,Credit Card,Corporate,2024-03
+ORD10019,2025-11-14,CUST1218,Tablet,Electronics,1,23802.85,0.0,2594.01,West,Debit Card,Small Business,2025-11
+ORD10020,2025-05-25,CUST1240,Cookware Set,Home & Kitchen,5,35215.79,0.1,6046.76,North,UPI,Small Business,2025-05
+ORD10021,2025-02-06,CUST1090,Office Chair,Furniture,3,37923.03,0.1,6845.6,East,Debit Card,Small Business,2025-02
+ORD10022,2025-04-17,CUST1178,Dinner Set,Home & Kitchen,2,11343.89,0.15,1844.95,South,Debit Card,Small Business,2025-04
+ORD10023,2024-10-30,CUST1140,Mixer,Home & Kitchen,1,6295.25,0.1,611.68,Central,Net Banking,Small Business,2024-10
+ORD10024,2024-05-31,CUST1054,Sofa,Furniture,3,74382.87,0.1,16693.16,North,Cash on Delivery,Small Business,2024-05
+ORD10025,2025-04-17,CUST1099,Cookware Set,Home & Kitchen,4,11854.91,0.1,1416.15,North,Net Banking,Corporate,2025-04
+ORD10026,2024-06-09,CUST1068,Sneakers,Clothing,3,14045.8,0.1,1262.07,North,Net Banking,Small Business,2024-06
+ORD10027,2025-04-14,CUST1119,Headphones,Electronics,1,7410.37,0.1,1087.57,Central,Debit Card,Corporate,2025-04
+ORD10028,2025-04-25,CUST1197,Bookshelf,Furniture,2,20089.96,0.05,3847.64,West,Net Banking,Small Business,2025-04
+ORD10029,2024-06-06,CUST1221,Smartwatch,Electronics,1,3047.11,0.0,849.87,Central,Debit Card,Consumer,2024-06
+ORD10030,2025-11-30,CUST1225,Tablet,Electronics,1,42419.47,0.1,6764.14,West,Net Banking,Consumer,2025-11
+ORD10031,2025-07-23,CUST1067,Laptop,Electronics,2,106670.68,0.1,24772.23,South,Credit Card,Small Business,2025-07
+ORD10032,2024-09-02,CUST1176,Coffee Table,Furniture,1,13840.74,0.15,758.81,Central,Credit Card,Small Business,2024-09
+ORD10033,2024-02-05,CUST1173,Headphones,Electronics,5,19091.38,0.0,1547.11,West,UPI,Corporate,2024-02
+ORD10034,2025-12-27,CUST1191,Mixer,Home & Kitchen,3,7920.8,0.05,1090.03,East,UPI,Corporate,2025-12
+ORD10035,2024-02-22,CUST1060,Cookware Set,Home & Kitchen,3,6896.36,0.0,1272.02,West,Cash on Delivery,Consumer,2024-02
+ORD10036,2025-10-17,CUST1013,Desk,Furniture,5,42681.27,0.0,6925.92,South,Cash on Delivery,Corporate,2025-10
+ORD10037,2025-04-18,CUST1117,Coffee Maker,Home & Kitchen,3,35745.37,0.05,2794.98,North,Cash on Delivery,Consumer,2025-04
+ORD10038,2024-04-27,CUST1048,Laptop,Electronics,1,50158.33,0.05,5540.36,North,Net Banking,Consumer,2024-04
+ORD10039,2024-03-16,CUST1154,Laptop,Electronics,5,395860.22,0.1,51034.3,East,Net Banking,Corporate,2024-03
+ORD10040,2025-03-28,CUST1204,Sneakers,Clothing,1,2250.7,0.05,581.59,South,Credit Card,Consumer,2025-03
+ORD10041,2024-04-09,CUST1034,Desk,Furniture,5,62859.02,0.05,11671.04,West,Credit Card,Corporate,2024-04
+ORD10042,2024-01-16,CUST1024,Coffee Maker,Home & Kitchen,1,8133.87,0.1,1478.68,South,UPI,Small Business,2024-01
+ORD10043,2025-11-21,CUST1171,Dinner Set,Home & Kitchen,2,8397.19,0.1,593.68,Central,Cash on Delivery,Small Business,2025-11
+ORD10044,2024-01-12,CUST1095,Laptop,Electronics,2,176507.15,0.0,23791.79,South,Net Banking,Small Business,2024-01
+ORD10045,2025-08-24,CUST1162,Vacuum Cleaner,Home & Kitchen,1,13720.59,0.1,1675.0,East,UPI,Small Business,2025-08
+ORD10046,2025-02-23,CUST1217,Smartwatch,Electronics,2,32562.06,0.1,7179.75,Central,Net Banking,Consumer,2025-02
+ORD10047,2024-04-08,CUST1240,Smartwatch,Electronics,1,5843.15,0.1,935.98,West,Credit Card,Consumer,2024-04
+ORD10048,2024-10-05,CUST1217,Desk,Furniture,5,87248.96,0.0,18843.07,East,UPI,Corporate,2024-10
+ORD10049,2025-11-29,CUST1019,Cookware Set,Home & Kitchen,4,21333.71,0.15,1952.25,North,Cash on Delivery,Consumer,2025-11
+ORD10050,2025-01-18,CUST1052,Sofa,Furniture,1,50465.37,0.05,12743.13,East,Credit Card,Small Business,2025-01
+ORD10051,2025-04-13,CUST1228,Mixer,Home & Kitchen,3,13409.42,0.1,2088.39,Central,UPI,Small Business,2025-04
+ORD10052,2024-05-12,CUST1163,Jacket,Clothing,2,13309.29,0.0,2527.51,Central,Debit Card,Small Business,2024-05
+ORD10053,2024-09-09,CUST1230,Vacuum Cleaner,Home & Kitchen,1,16600.31,0.15,2509.03,Central,Credit Card,Consumer,2024-09
+ORD10054,2024-12-04,CUST1136,Vacuum Cleaner,Home & Kitchen,2,36756.91,0.0,3564.23,Central,UPI,Corporate,2024-12
+ORD10055,2024-09-08,CUST1159,Dinner Set,Home & Kitchen,1,2521.59,0.1,290.09,East,Net Banking,Corporate,2024-09
+ORD10056,2024-06-21,CUST1141,Desk,Furniture,2,27808.39,0.05,4154.31,South,Cash on Delivery,Corporate,2024-06
+ORD10057,2025-01-21,CUST1205,Dinner Set,Home & Kitchen,5,9152.37,0.15,1613.95,West,UPI,Small Business,2025-01
+ORD10058,2025-07-09,CUST1173,Cookware Set,Home & Kitchen,1,2663.13,0.0,726.09,Central,Net Banking,Small Business,2025-07
+ORD10059,2025-10-20,CUST1020,Mixer,Home & Kitchen,3,12965.65,0.2,785.69,North,Credit Card,Small Business,2025-10
+ORD10060,2025-10-17,CUST1215,Sofa,Furniture,1,22280.77,0.1,3606.43,North,Debit Card,Corporate,2025-10
+ORD10061,2024-05-01,CUST1092,Mixer,Home & Kitchen,4,29585.8,0.0,4353.02,West,Credit Card,Corporate,2024-05
+ORD10062,2025-05-16,CUST1191,Vacuum Cleaner,Home & Kitchen,5,35956.28,0.2,7451.66,North,UPI,Consumer,2025-05
+ORD10063,2025-01-24,CUST1082,Dinner Set,Home & Kitchen,5,24076.5,0.0,2293.05,East,Net Banking,Small Business,2025-01
+ORD10064,2025-01-08,CUST1065,Smartphone,Electronics,2,30238.94,0.1,2357.63,South,UPI,Small Business,2025-01
+ORD10065,2025-02-08,CUST1240,Cookware Set,Home & Kitchen,2,17413.26,0.0,1859.22,West,UPI,Consumer,2025-02
+ORD10066,2025-12-14,CUST1202,Tablet,Electronics,5,224394.63,0.1,42685.28,East,UPI,Consumer,2025-12
+ORD10067,2025-03-21,CUST1193,Sneakers,Clothing,1,2457.02,0.2,322.45,North,Credit Card,Small Business,2025-03
+ORD10068,2024-11-01,CUST1012,Bookshelf,Furniture,2,5879.19,0.1,1172.68,North,Cash on Delivery,Consumer,2024-11
+ORD10069,2025-03-10,CUST1103,Cookware Set,Home & Kitchen,5,13824.55,0.1,2568.82,West,Credit Card,Corporate,2025-03
+ORD10070,2024-09-05,CUST1166,Vacuum Cleaner,Home & Kitchen,3,41546.3,0.0,9359.53,North,Cash on Delivery,Corporate,2024-09
+ORD10071,2025-02-04,CUST1074,Coffee Table,Furniture,5,68310.64,0.15,8154.2,North,Cash on Delivery,Consumer,2025-02
+ORD10072,2024-04-20,CUST1249,Smartphone,Electronics,2,91212.79,0.05,17255.65,East,Cash on Delivery,Consumer,2024-04
+ORD10073,2025-09-25,CUST1051,Headphones,Electronics,3,28667.23,0.1,2278.01,East,Credit Card,Consumer,2025-09
+ORD10074,2025-10-06,CUST1233,Vacuum Cleaner,Home & Kitchen,5,45894.28,0.0,8708.12,West,Credit Card,Corporate,2025-10
+ORD10075,2024-09-05,CUST1047,Smartphone,Electronics,2,35041.33,0.1,1852.37,North,Debit Card,Small Business,2024-09
+ORD10076,2024-09-09,CUST1180,Mixer,Home & Kitchen,2,4821.08,0.15,214.07,South,Cash on Delivery,Small Business,2024-09
+ORD10077,2024-01-07,CUST1003,Sneakers,Clothing,5,23338.58,0.0,2556.69,East,Cash on Delivery,Consumer,2024-01
+ORD10078,2025-09-22,CUST1229,Vacuum Cleaner,Home & Kitchen,3,33376.88,0.05,2786.1,West,Credit Card,Small Business,2025-09
+ORD10079,2025-06-08,CUST1212,Cookware Set,Home & Kitchen,2,6644.85,0.1,608.96,North,Cash on Delivery,Corporate,2025-06
+ORD10080,2024-02-03,CUST1111,Headphones,Electronics,2,16274.1,0.0,3050.11,North,Cash on Delivery,Small Business,2024-02
+ORD10081,2024-11-10,CUST1109,Coffee Table,Furniture,4,28702.31,0.1,4568.14,Central,UPI,Consumer,2024-11
+ORD10082,2024-12-15,CUST1095,Office Chair,Furniture,4,33148.77,0.15,1494.26,North,Debit Card,Small Business,2024-12
+ORD10083,2025-10-07,CUST1118,Bookshelf,Furniture,2,20454.37,0.1,4673.4,North,Debit Card,Corporate,2025-10
+ORD10084,2024-11-21,CUST1154,Smartphone,Electronics,2,84155.27,0.05,18211.08,West,Debit Card,Consumer,2024-11
+ORD10085,2024-05-18,CUST1100,Dinner Set,Home & Kitchen,1,2549.93,0.1,261.94,Central,Debit Card,Small Business,2024-05
+ORD10086,2024-01-13,CUST1168,Laptop,Electronics,2,110907.67,0.1,17166.78,South,Cash on Delivery,Consumer,2024-01
+ORD10087,2025-02-22,CUST1094,Tablet,Electronics,1,9097.59,0.1,1267.43,North,Net Banking,Corporate,2025-02
+ORD10088,2025-08-10,CUST1227,Jeans,Clothing,5,9628.16,0.1,2240.17,East,UPI,Corporate,2025-08
+ORD10089,2025-12-25,CUST1165,Bookshelf,Furniture,5,64676.45,0.0,7291.05,Central,Debit Card,Small Business,2025-12
+ORD10090,2025-02-05,CUST1040,Sneakers,Clothing,4,19163.42,0.05,3452.51,East,Net Banking,Corporate,2025-02
+ORD10091,2025-05-17,CUST1194,Laptop,Electronics,1,78642.42,0.0,20440.34,Central,Debit Card,Small Business,2025-05
+ORD10092,2025-03-23,CUST1244,Coffee Maker,Home & Kitchen,3,22081.51,0.1,2472.71,Central,UPI,Corporate,2025-03
+ORD10093,2025-02-14,CUST1183,Desk,Furniture,5,86583.58,0.0,12324.69,North,Cash on Delivery,Corporate,2025-02
+ORD10094,2024-06-07,CUST1047,Smartphone,Electronics,3,143367.64,0.15,6893.58,West,Net Banking,Small Business,2024-06
+ORD10095,2024-04-04,CUST1115,Bookshelf,Furniture,4,17276.43,0.1,3265.37,East,Cash on Delivery,Corporate,2024-04
+ORD10096,2025-07-03,CUST1134,T-Shirt,Clothing,4,5114.95,0.0,1338.53,South,Debit Card,Corporate,2025-07
+ORD10097,2025-11-13,CUST1204,Jacket,Clothing,2,4852.05,0.1,235.92,West,Cash on Delivery,Consumer,2025-11
+ORD10098,2024-02-20,CUST1029,Tablet,Electronics,2,65092.23,0.15,6664.6,North,Debit Card,Small Business,2024-02
+ORD10099,2024-01-01,CUST1063,Laptop,Electronics,5,250478.56,0.0,29372.16,East,Net Banking,Small Business,2024-01
+ORD10100,2025-07-28,CUST1244,Sofa,Furniture,2,82435.1,0.15,2343.33,North,Credit Card,Small Business,2025-07
+ORD10101,2025-10-01,CUST1171,Office Chair,Furniture,2,18054.75,0.05,4444.92,East,Cash on Delivery,Small Business,2025-10
+ORD10102,2024-06-09,CUST1177,Coffee Maker,Home & Kitchen,1,5679.78,0.05,830.87,Central,Debit Card,Corporate,2024-06
+ORD10103,2025-09-21,CUST1086,Vacuum Cleaner,Home & Kitchen,1,11962.45,0.2,475.3,West,Net Banking,Consumer,2025-09
+ORD10104,2025-12-23,CUST1062,Desk,Furniture,5,84155.42,0.05,12443.03,Central,UPI,Consumer,2025-12
+ORD10105,2024-07-12,CUST1246,Mixer,Home & Kitchen,2,10652.59,0.05,2187.1,West,UPI,Corporate,2024-07
+ORD10106,2025-10-04,CUST1032,Office Chair,Furniture,4,59798.53,0.0,15090.59,South,Credit Card,Small Business,2025-10
+ORD10107,2024-06-26,CUST1135,Sneakers,Clothing,1,5064.79,0.0,563.36,Central,UPI,Consumer,2024-06
+ORD10108,2024-08-26,CUST1229,Headphones,Electronics,3,9562.92,0.1,1568.41,East,Debit Card,Consumer,2024-08
+ORD10109,2024-04-29,CUST1046,Dress,Clothing,3,11817.27,0.0,2652.43,East,Cash on Delivery,Consumer,2024-04
+ORD10110,2024-05-30,CUST1085,Sneakers,Clothing,2,7235.03,0.0,702.53,East,Net Banking,Small Business,2024-05
+ORD10111,2025-06-06,CUST1234,Smartwatch,Electronics,2,28841.9,0.15,5508.48,South,Debit Card,Small Business,2025-06
+ORD10112,2024-08-13,CUST1053,Jeans,Clothing,5,14774.9,0.05,2554.72,West,Debit Card,Corporate,2024-08
+ORD10113,2025-12-27,CUST1128,Jeans,Clothing,2,2740.07,0.1,663.3,North,Credit Card,Small Business,2025-12
+ORD10114,2024-10-04,CUST1235,Cookware Set,Home & Kitchen,2,7468.95,0.1,721.33,West,Credit Card,Corporate,2024-10
+ORD10115,2024-02-11,CUST1100,Jacket,Clothing,5,27280.55,0.0,7170.96,North,Credit Card,Consumer,2024-02
+ORD10116,2024-12-07,CUST1213,Tablet,Electronics,2,64902.27,0.1,4304.04,East,UPI,Small Business,2024-12
+ORD10117,2025-03-30,CUST1138,Office Chair,Furniture,2,26133.12,0.1,4651.89,Central,UPI,Corporate,2025-03
+ORD10118,2025-11-23,CUST1036,Sneakers,Clothing,4,6691.8,0.2,313.67,East,Credit Card,Consumer,2025-11
+ORD10119,2024-08-14,CUST1054,T-Shirt,Clothing,4,3151.09,0.1,329.05,South,Net Banking,Consumer,2024-08
+ORD10120,2025-05-21,CUST1109,Smartwatch,Electronics,3,39545.45,0.1,2186.28,East,Credit Card,Consumer,2025-05
+ORD10121,2024-03-01,CUST1171,Smartphone,Electronics,1,17273.56,0.05,2505.68,South,UPI,Small Business,2024-03
+ORD10122,2024-04-11,CUST1098,Headphones,Electronics,5,50050.63,0.0,13690.84,West,Debit Card,Consumer,2024-04
+ORD10123,2025-05-11,CUST1047,Jeans,Clothing,1,3057.09,0.0,825.56,West,Debit Card,Small Business,2025-05
+ORD10124,2025-07-24,CUST1154,Cookware Set,Home & Kitchen,1,5816.21,0.2,810.39,North,Net Banking,Corporate,2025-07
+ORD10125,2024-09-06,CUST1135,Dress,Clothing,1,1367.83,0.0,264.8,Central,UPI,Small Business,2024-09
+ORD10126,2025-01-06,CUST1167,Mixer,Home & Kitchen,3,7521.72,0.2,788.6,East,Credit Card,Small Business,2025-01
+ORD10127,2024-05-10,CUST1037,Coffee Table,Furniture,3,35163.86,0.1,4965.57,East,Credit Card,Small Business,2024-05
+ORD10128,2025-01-31,CUST1210,Jeans,Clothing,1,2264.93,0.1,401.64,North,Net Banking,Corporate,2025-01
+ORD10129,2024-05-20,CUST1018,Jeans,Clothing,3,4426.31,0.15,140.55,East,Debit Card,Small Business,2024-05
+ORD10130,2025-11-27,CUST1016,Sneakers,Clothing,1,3775.69,0.05,598.35,West,UPI,Corporate,2025-11
+ORD10131,2024-05-21,CUST1120,Desk,Furniture,1,16405.35,0.0,1674.9,South,Cash on Delivery,Corporate,2024-05
+ORD10132,2025-02-02,CUST1049,Tablet,Electronics,1,9346.98,0.2,177.78,North,Cash on Delivery,Small Business,2025-02
+ORD10133,2024-11-14,CUST1046,Tablet,Electronics,3,111925.26,0.1,27026.16,East,Net Banking,Corporate,2024-11
+ORD10134,2024-11-05,CUST1117,Desk,Furniture,3,70796.95,0.05,16287.91,East,Net Banking,Corporate,2024-11
+ORD10135,2024-09-15,CUST1120,Coffee Table,Furniture,1,4657.24,0.0,546.24,Central,Net Banking,Corporate,2024-09
+ORD10136,2025-07-26,CUST1123,Dress,Clothing,1,1617.63,0.2,338.05,South,Debit Card,Corporate,2025-07
+ORD10137,2024-04-29,CUST1125,Vacuum Cleaner,Home & Kitchen,3,39372.79,0.15,2850.12,North,UPI,Corporate,2024-04
+ORD10138,2025-06-24,CUST1137,Tablet,Electronics,1,12976.5,0.05,1519.44,East,UPI,Corporate,2025-06
+ORD10139,2024-05-03,CUST1207,Jeans,Clothing,1,1153.32,0.1,71.96,East,Net Banking,Corporate,2024-05
+ORD10140,2025-08-15,CUST1114,Vacuum Cleaner,Home & Kitchen,4,24862.77,0.0,6436.87,Central,Net Banking,Small Business,2025-08
+ORD10141,2024-10-15,CUST1006,Headphones,Electronics,2,8686.62,0.1,1892.8,East,Cash on Delivery,Consumer,2024-10
+ORD10142,2024-12-21,CUST1191,Mixer,Home & Kitchen,3,19187.99,0.0,5104.35,East,Cash on Delivery,Small Business,2024-12
+ORD10143,2025-03-01,CUST1138,Tablet,Electronics,2,85946.18,0.05,20482.2,East,Net Banking,Corporate,2025-03
+ORD10144,2025-06-07,CUST1039,Desk,Furniture,4,35617.24,0.1,6992.63,South,Net Banking,Corporate,2025-06
+ORD10145,2025-11-05,CUST1240,Cookware Set,Home & Kitchen,2,11661.76,0.1,1784.22,East,Credit Card,Consumer,2025-11
+ORD10146,2024-10-04,CUST1196,Smartphone,Electronics,4,127314.34,0.0,29376.48,West,Cash on Delivery,Corporate,2024-10
+ORD10147,2025-12-05,CUST1022,Smartwatch,Electronics,1,7880.93,0.15,1333.57,South,Debit Card,Corporate,2025-12
+ORD10148,2025-01-15,CUST1204,Vacuum Cleaner,Home & Kitchen,5,94298.07,0.05,18106.62,Central,Debit Card,Consumer,2025-01
+ORD10149,2025-04-26,CUST1174,Office Chair,Furniture,3,28026.43,0.05,1757.42,South,Net Banking,Consumer,2025-04
+ORD10150,2024-05-09,CUST1175,Headphones,Electronics,5,26843.66,0.1,2393.22,West,Debit Card,Small Business,2024-05
+ORD10151,2024-10-29,CUST1208,Headphones,Electronics,4,45838.0,0.0,10371.03,Central,Debit Card,Corporate,2024-10
+ORD10152,2025-06-10,CUST1162,Coffee Maker,Home & Kitchen,3,17928.16,0.05,2270.58,Central,Debit Card,Consumer,2025-06
+ORD10153,2025-03-05,CUST1217,Jeans,Clothing,4,9478.44,0.05,2427.8,North,Net Banking,Consumer,2025-03
+ORD10154,2025-11-23,CUST1024,Bookshelf,Furniture,2,20826.81,0.15,3181.17,West,Credit Card,Small Business,2025-11
+ORD10155,2024-08-23,CUST1084,Dinner Set,Home & Kitchen,1,5880.96,0.0,1174.22,West,UPI,Corporate,2024-08
+ORD10156,2025-01-29,CUST1064,Mixer,Home & Kitchen,5,24717.91,0.05,5487.67,Central,UPI,Consumer,2025-01
+ORD10157,2025-06-27,CUST1011,Vacuum Cleaner,Home & Kitchen,2,28893.01,0.05,5273.09,Central,UPI,Consumer,2025-06
+ORD10158,2025-02-04,CUST1076,Office Chair,Furniture,3,47884.68,0.05,3997.7,North,Cash on Delivery,Consumer,2025-02
+ORD10159,2025-08-11,CUST1116,Coffee Table,Furniture,2,28236.41,0.05,4688.44,South,Credit Card,Corporate,2025-08
+ORD10160,2025-03-03,CUST1049,Desk,Furniture,2,18046.29,0.15,1218.67,East,Net Banking,Small Business,2025-03
+ORD10161,2025-01-04,CUST1204,Office Chair,Furniture,1,12732.1,0.0,2396.94,South,Cash on Delivery,Corporate,2025-01
+ORD10162,2024-07-26,CUST1132,Dinner Set,Home & Kitchen,3,9595.88,0.05,1867.97,South,Credit Card,Small Business,2024-07
+ORD10163,2024-01-12,CUST1087,Headphones,Electronics,4,5213.86,0.1,319.75,West,Net Banking,Consumer,2024-01
+ORD10164,2025-09-22,CUST1053,Jacket,Clothing,3,12188.9,0.2,943.17,East,Cash on Delivery,Corporate,2025-09
+ORD10165,2025-10-04,CUST1156,Office Chair,Furniture,5,57398.49,0.2,11764.32,South,Debit Card,Small Business,2025-10
+ORD10166,2024-01-24,CUST1148,Dress,Clothing,4,8716.78,0.0,2372.32,Central,Cash on Delivery,Corporate,2024-01
+ORD10167,2025-02-23,CUST1250,Dinner Set,Home & Kitchen,2,7270.3,0.15,1041.36,Central,Credit Card,Corporate,2025-02
+ORD10168,2025-09-28,CUST1012,Dress,Clothing,2,7396.27,0.2,493.86,East,Net Banking,Corporate,2025-09
+ORD10169,2025-04-22,CUST1087,Bookshelf,Furniture,1,13031.98,0.0,2908.28,South,Cash on Delivery,Corporate,2025-04
+ORD10170,2024-11-13,CUST1246,Sneakers,Clothing,5,21157.41,0.15,2664.89,West,Net Banking,Small Business,2024-11
+ORD10171,2024-05-24,CUST1123,Sneakers,Clothing,1,4492.68,0.1,287.77,North,UPI,Corporate,2024-05
+ORD10172,2024-10-27,CUST1151,Headphones,Electronics,1,6990.49,0.15,375.21,East,Credit Card,Small Business,2024-10
+ORD10173,2024-09-13,CUST1133,Sneakers,Clothing,5,18294.69,0.05,4176.25,West,Debit Card,Consumer,2024-09
+ORD10174,2024-06-13,CUST1049,Dinner Set,Home & Kitchen,3,9683.48,0.1,1721.34,North,Cash on Delivery,Small Business,2024-06
+ORD10175,2025-10-03,CUST1201,Dress,Clothing,3,9962.8,0.0,1334.52,Central,Cash on Delivery,Corporate,2025-10
+ORD10176,2025-11-21,CUST1206,Laptop,Electronics,5,201979.78,0.2,14791.23,West,Credit Card,Consumer,2025-11
+ORD10177,2024-07-03,CUST1039,Vacuum Cleaner,Home & Kitchen,3,58430.34,0.0,8450.55,East,Credit Card,Small Business,2024-07
+ORD10178,2025-01-09,CUST1008,Jeans,Clothing,5,12120.82,0.0,3247.94,South,Net Banking,Consumer,2025-01
+ORD10179,2024-07-11,CUST1055,Bookshelf,Furniture,5,19495.86,0.2,1190.44,South,Debit Card,Corporate,2024-07
+ORD10180,2025-08-10,CUST1219,Vacuum Cleaner,Home & Kitchen,2,14725.76,0.15,2085.49,North,Cash on Delivery,Consumer,2025-08
+ORD10181,2024-08-07,CUST1194,Laptop,Electronics,5,246174.22,0.1,39495.46,South,UPI,Consumer,2024-08
+ORD10182,2025-05-03,CUST1203,Sofa,Furniture,5,253725.69,0.15,35750.77,West,Credit Card,Consumer,2025-05
+ORD10183,2024-10-05,CUST1083,Office Chair,Furniture,3,23591.15,0.15,4245.39,Central,Debit Card,Consumer,2024-10
+ORD10184,2025-08-27,CUST1217,Desk,Furniture,1,6748.47,0.05,956.49,North,UPI,Consumer,2025-08
+ORD10185,2024-01-03,CUST1085,Headphones,Electronics,2,6299.94,0.1,495.74,South,Credit Card,Corporate,2024-01
+ORD10186,2024-02-12,CUST1176,Jeans,Clothing,5,7713.41,0.0,1352.46,South,Cash on Delivery,Small Business,2024-02
+ORD10187,2024-05-03,CUST1143,T-Shirt,Clothing,3,1571.11,0.0,329.14,North,Cash on Delivery,Small Business,2024-05
+ORD10188,2024-11-29,CUST1125,Coffee Maker,Home & Kitchen,5,17685.24,0.05,1793.49,West,Net Banking,Corporate,2024-11
+ORD10189,2025-08-11,CUST1132,Dress,Clothing,2,5800.66,0.1,1091.86,South,UPI,Corporate,2025-08
+ORD10190,2025-08-05,CUST1191,T-Shirt,Clothing,4,2640.76,0.0,488.63,North,Credit Card,Consumer,2025-08
+ORD10191,2025-01-19,CUST1172,Coffee Table,Furniture,4,64024.43,0.05,14322.17,Central,Credit Card,Small Business,2025-01
+ORD10192,2025-06-04,CUST1015,Jacket,Clothing,5,21284.25,0.15,1556.22,South,Credit Card,Consumer,2025-06
+ORD10193,2024-02-19,CUST1152,Coffee Table,Furniture,1,16600.32,0.0,3919.42,East,Cash on Delivery,Small Business,2024-02
+ORD10194,2024-08-29,CUST1069,Coffee Table,Furniture,3,41400.23,0.1,5603.67,North,Debit Card,Corporate,2024-08
+ORD10195,2025-02-22,CUST1220,Laptop,Electronics,1,54753.29,0.0,7799.84,East,Credit Card,Consumer,2025-02
+ORD10196,2024-09-19,CUST1085,Sneakers,Clothing,1,5432.57,0.05,1412.78,South,Debit Card,Corporate,2024-09
+ORD10197,2025-06-14,CUST1068,Desk,Furniture,3,48099.13,0.2,1716.12,South,Credit Card,Small Business,2025-06
+ORD10198,2025-10-09,CUST1097,Jacket,Clothing,5,10187.66,0.15,671.1,East,UPI,Small Business,2025-10
+ORD10199,2025-06-22,CUST1160,Smartwatch,Electronics,4,49816.89,0.0,11959.61,Central,Credit Card,Small Business,2025-06
+ORD10200,2024-06-20,CUST1002,Jeans,Clothing,3,5837.9,0.0,528.14,North,Debit Card,Corporate,2024-06
+ORD10201,2025-04-21,CUST1031,Dinner Set,Home & Kitchen,4,7323.13,0.0,1994.33,North,Credit Card,Corporate,2025-04
+ORD10202,2025-06-25,CUST1237,Mixer,Home & Kitchen,4,8021.77,0.2,842.1,West,Debit Card,Corporate,2025-06
+ORD10203,2024-03-24,CUST1198,Tablet,Electronics,4,157948.84,0.0,33850.28,South,UPI,Consumer,2024-03
+ORD10204,2025-04-25,CUST1151,Mixer,Home & Kitchen,4,19035.4,0.1,994.26,South,Net Banking,Corporate,2025-04
+ORD10205,2024-06-28,CUST1190,Sofa,Furniture,3,56831.77,0.0,10340.25,South,Cash on Delivery,Corporate,2024-06
+ORD10206,2024-08-31,CUST1234,Office Chair,Furniture,3,45770.66,0.1,7246.19,West,UPI,Corporate,2024-08
+ORD10207,2025-04-06,CUST1134,Office Chair,Furniture,3,42192.48,0.1,6392.0,East,Cash on Delivery,Corporate,2025-04
+ORD10208,2025-04-10,CUST1206,Sofa,Furniture,3,88541.28,0.0,19389.67,West,Credit Card,Corporate,2025-04
+ORD10209,2024-04-19,CUST1080,Smartphone,Electronics,1,15749.14,0.2,1691.65,Central,Credit Card,Small Business,2024-04
+ORD10210,2025-06-20,CUST1079,Headphones,Electronics,1,4846.76,0.1,336.13,West,Net Banking,Consumer,2025-06
+ORD10211,2024-02-12,CUST1130,Sneakers,Clothing,5,36159.26,0.0,7527.1,West,Debit Card,Small Business,2024-02
+ORD10212,2025-11-20,CUST1159,Coffee Maker,Home & Kitchen,2,18569.26,0.05,1376.59,North,Debit Card,Consumer,2025-11
+ORD10213,2024-03-20,CUST1144,Headphones,Electronics,4,6919.53,0.05,572.31,West,UPI,Small Business,2024-03
+ORD10214,2024-05-03,CUST1166,Bookshelf,Furniture,4,48517.04,0.05,9086.23,South,Net Banking,Small Business,2024-05
+ORD10215,2025-08-20,CUST1133,Headphones,Electronics,4,19172.34,0.05,1876.54,South,Debit Card,Consumer,2025-08
+ORD10216,2024-03-05,CUST1013,Office Chair,Furniture,2,15079.63,0.1,1250.69,Central,Credit Card,Corporate,2024-03
+ORD10217,2025-04-09,CUST1227,Jacket,Clothing,2,13758.74,0.0,1218.02,North,Cash on Delivery,Small Business,2025-04
+ORD10218,2025-07-17,CUST1112,Dinner Set,Home & Kitchen,5,14074.75,0.05,1302.05,West,Credit Card,Small Business,2025-07
+ORD10219,2025-01-31,CUST1113,Sofa,Furniture,5,202509.88,0.05,44451.59,North,UPI,Consumer,2025-01
+ORD10220,2024-08-29,CUST1058,Sofa,Furniture,4,183864.25,0.0,24982.29,West,Net Banking,Small Business,2024-08
+ORD10221,2024-06-21,CUST1211,Smartphone,Electronics,1,30967.41,0.1,1806.34,Central,Cash on Delivery,Consumer,2024-06
+ORD10222,2025-03-10,CUST1152,Tablet,Electronics,1,10721.91,0.1,1895.71,East,UPI,Consumer,2025-03
+ORD10223,2025-03-11,CUST1143,Dinner Set,Home & Kitchen,2,10556.96,0.05,2753.44,East,Debit Card,Small Business,2025-03
+ORD10224,2024-11-15,CUST1138,T-Shirt,Clothing,5,4660.97,0.1,922.29,West,UPI,Small Business,2024-11
+ORD10225,2025-07-14,CUST1036,Bookshelf,Furniture,1,9784.54,0.2,1403.79,West,UPI,Consumer,2025-07
+ORD10226,2025-01-08,CUST1013,Vacuum Cleaner,Home & Kitchen,4,37366.28,0.05,9658.96,Central,Cash on Delivery,Corporate,2025-01
+ORD10227,2025-10-26,CUST1232,T-Shirt,Clothing,1,445.49,0.2,24.47,East,Cash on Delivery,Corporate,2025-10
+ORD10228,2025-11-16,CUST1113,Vacuum Cleaner,Home & Kitchen,4,76584.55,0.0,9151.4,Central,Debit Card,Corporate,2025-11
+ORD10229,2025-10-22,CUST1126,Desk,Furniture,1,20013.53,0.1,3446.61,West,Debit Card,Corporate,2025-10
+ORD10230,2025-06-24,CUST1213,T-Shirt,Clothing,4,3400.52,0.0,384.13,West,Debit Card,Corporate,2025-06
+ORD10231,2025-12-01,CUST1097,Dress,Clothing,4,11240.06,0.1,1724.76,East,Debit Card,Small Business,2025-12
+ORD10232,2024-12-27,CUST1186,Desk,Furniture,1,14780.74,0.15,879.67,North,Cash on Delivery,Consumer,2024-12
+ORD10233,2025-05-05,CUST1217,Headphones,Electronics,3,33943.24,0.05,7552.85,South,Net Banking,Corporate,2025-05
+ORD10234,2025-05-14,CUST1164,Desk,Furniture,2,34332.26,0.05,7527.63,South,Credit Card,Corporate,2025-05
+ORD10235,2025-08-09,CUST1144,Jeans,Clothing,1,2332.15,0.2,194.94,East,Debit Card,Consumer,2025-08
+ORD10236,2024-08-14,CUST1154,Smartwatch,Electronics,4,40215.45,0.1,8937.45,Central,Net Banking,Corporate,2024-08
+ORD10237,2024-02-26,CUST1173,Bookshelf,Furniture,2,9252.85,0.1,1074.24,West,UPI,Small Business,2024-02
+ORD10238,2024-02-24,CUST1244,Desk,Furniture,3,46972.54,0.0,9206.47,West,Credit Card,Corporate,2024-02
+ORD10239,2024-07-29,CUST1150,Vacuum Cleaner,Home & Kitchen,4,47709.43,0.15,6066.31,Central,Cash on Delivery,Corporate,2024-07
+ORD10240,2024-12-15,CUST1183,Office Chair,Furniture,4,27820.61,0.1,3701.25,North,UPI,Corporate,2024-12
+ORD10241,2024-04-27,CUST1045,Dinner Set,Home & Kitchen,4,6638.34,0.1,1624.2,North,UPI,Corporate,2024-04
+ORD10242,2024-05-03,CUST1075,Smartwatch,Electronics,3,36892.11,0.1,8973.09,North,Credit Card,Consumer,2024-05
+ORD10243,2024-09-10,CUST1118,Dinner Set,Home & Kitchen,2,6984.59,0.0,1536.96,Central,UPI,Small Business,2024-09
+ORD10244,2025-08-03,CUST1093,Jacket,Clothing,3,16851.79,0.05,2501.33,Central,Cash on Delivery,Consumer,2025-08
+ORD10245,2024-10-21,CUST1242,Coffee Table,Furniture,4,68491.78,0.0,6583.45,East,UPI,Consumer,2024-10
+ORD10246,2025-08-18,CUST1152,Smartwatch,Electronics,4,78896.16,0.0,12605.02,North,Cash on Delivery,Consumer,2025-08
+ORD10247,2024-09-26,CUST1120,Jeans,Clothing,4,4949.76,0.05,582.2,South,Credit Card,Consumer,2024-09
+ORD10248,2025-08-18,CUST1082,Jacket,Clothing,1,3173.66,0.05,219.69,South,Debit Card,Consumer,2025-08
+ORD10249,2025-11-02,CUST1248,Smartwatch,Electronics,3,27336.53,0.05,6628.2,East,Cash on Delivery,Small Business,2025-11
+ORD10250,2024-05-21,CUST1057,Mixer,Home & Kitchen,2,13009.29,0.15,2407.27,Central,Credit Card,Consumer,2024-05
+ORD10251,2025-01-05,CUST1089,Vacuum Cleaner,Home & Kitchen,2,14348.95,0.0,2118.66,Central,Cash on Delivery,Consumer,2025-01
+ORD10252,2024-11-22,CUST1086,Sofa,Furniture,5,79957.91,0.0,10409.99,North,UPI,Consumer,2024-11
+ORD10253,2025-06-12,CUST1098,Smartphone,Electronics,3,106292.15,0.0,23550.83,South,UPI,Corporate,2025-06
+ORD10254,2025-03-10,CUST1125,Tablet,Electronics,1,43045.13,0.1,5916.95,West,Cash on Delivery,Small Business,2025-03
+ORD10255,2025-01-25,CUST1021,Coffee Table,Furniture,3,45116.81,0.15,3057.69,West,Credit Card,Small Business,2025-01
+ORD10256,2025-01-15,CUST1233,Smartwatch,Electronics,5,87871.09,0.1,6794.54,South,Cash on Delivery,Corporate,2025-01
+ORD10257,2024-02-13,CUST1097,Cookware Set,Home & Kitchen,1,2217.34,0.0,329.79,South,Cash on Delivery,Small Business,2024-02
+ORD10258,2025-12-09,CUST1051,Office Chair,Furniture,1,9343.37,0.05,758.51,East,Cash on Delivery,Corporate,2025-12
+ORD10259,2024-03-12,CUST1055,Bookshelf,Furniture,4,21915.23,0.15,1814.33,North,Credit Card,Corporate,2024-03
+ORD10260,2024-09-15,CUST1027,Dinner Set,Home & Kitchen,2,8679.22,0.05,2030.38,South,Debit Card,Corporate,2024-09
+ORD10261,2025-09-04,CUST1004,Laptop,Electronics,5,323617.81,0.1,67660.56,East,UPI,Small Business,2025-09
+ORD10262,2025-06-16,CUST1158,Sneakers,Clothing,1,3592.84,0.05,931.7,Central,Credit Card,Corporate,2025-06
+ORD10263,2025-10-27,CUST1126,Tablet,Electronics,1,32390.23,0.0,7922.38,Central,Debit Card,Consumer,2025-10
+ORD10264,2025-01-11,CUST1139,Sofa,Furniture,2,103715.72,0.0,24053.38,South,Cash on Delivery,Consumer,2025-01
+ORD10265,2024-10-03,CUST1156,Smartphone,Electronics,4,226163.83,0.05,21994.96,South,UPI,Consumer,2024-10
+ORD10266,2024-03-15,CUST1185,Headphones,Electronics,1,2305.52,0.1,191.94,North,Net Banking,Small Business,2024-03
+ORD10267,2024-03-06,CUST1227,Dress,Clothing,1,2165.1,0.0,466.01,West,UPI,Consumer,2024-03
+ORD10268,2024-05-22,CUST1191,Bookshelf,Furniture,3,10454.54,0.1,1542.37,Central,Debit Card,Consumer,2024-05
+ORD10269,2024-07-25,CUST1210,Sneakers,Clothing,4,22124.96,0.15,3998.27,East,UPI,Corporate,2024-07
+ORD10270,2025-10-20,CUST1030,Smartphone,Electronics,4,144131.04,0.05,12722.41,East,Cash on Delivery,Consumer,2025-10
+ORD10271,2024-03-23,CUST1110,Bookshelf,Furniture,2,19006.16,0.2,674.54,East,Debit Card,Corporate,2024-03
+ORD10272,2024-03-13,CUST1124,Coffee Maker,Home & Kitchen,4,40508.42,0.2,5439.02,North,Cash on Delivery,Small Business,2024-03
+ORD10273,2024-10-12,CUST1009,Dress,Clothing,5,13092.3,0.1,841.93,North,Cash on Delivery,Consumer,2024-10
+ORD10274,2024-02-10,CUST1196,Sneakers,Clothing,3,16529.45,0.0,3736.47,East,Cash on Delivery,Corporate,2024-02
+ORD10275,2024-01-16,CUST1221,Sofa,Furniture,1,23894.69,0.2,3231.4,North,Cash on Delivery,Small Business,2024-01
+ORD10276,2024-10-30,CUST1020,T-Shirt,Clothing,2,3229.32,0.1,570.83,Central,Debit Card,Consumer,2024-10
+ORD10277,2025-04-24,CUST1065,Sofa,Furniture,4,190172.9,0.15,7690.09,Central,Cash on Delivery,Corporate,2025-04
+ORD10278,2025-02-09,CUST1232,Jeans,Clothing,1,2154.79,0.05,205.71,Central,Debit Card,Corporate,2025-02
+ORD10279,2025-06-23,CUST1004,Dinner Set,Home & Kitchen,3,17515.24,0.0,3196.05,West,Net Banking,Small Business,2025-06
+ORD10280,2025-08-06,CUST1087,Jeans,Clothing,2,6433.82,0.05,1668.08,North,Credit Card,Consumer,2025-08
+ORD10281,2025-03-24,CUST1185,Jeans,Clothing,3,7768.09,0.0,1051.51,Central,Net Banking,Consumer,2025-03
+ORD10282,2025-11-19,CUST1141,Headphones,Electronics,3,8997.66,0.05,1415.85,Central,UPI,Corporate,2025-11
+ORD10283,2024-12-06,CUST1245,Cookware Set,Home & Kitchen,3,9569.0,0.15,808.4,North,Credit Card,Small Business,2024-12
+ORD10284,2025-07-24,CUST1167,Sofa,Furniture,5,156111.97,0.05,35303.37,North,Net Banking,Small Business,2025-07
+ORD10285,2024-06-16,CUST1108,Sneakers,Clothing,5,31821.86,0.2,1369.64,East,Cash on Delivery,Consumer,2024-06
+ORD10286,2024-09-06,CUST1197,Jacket,Clothing,1,4283.6,0.15,936.02,North,Debit Card,Corporate,2024-09
+ORD10287,2024-11-19,CUST1222,Jacket,Clothing,1,5533.14,0.1,1008.79,North,Cash on Delivery,Corporate,2024-11
+ORD10288,2024-11-27,CUST1122,Tablet,Electronics,4,53427.6,0.1,12024.64,East,UPI,Small Business,2024-11
+ORD10289,2024-09-22,CUST1142,Smartphone,Electronics,1,45699.49,0.1,10173.06,South,Debit Card,Corporate,2024-09
+ORD10290,2025-09-20,CUST1002,Sofa,Furniture,4,170263.22,0.0,35342.46,Central,Debit Card,Corporate,2025-09
+ORD10291,2024-11-06,CUST1045,Bookshelf,Furniture,1,12198.14,0.05,1482.17,South,Net Banking,Consumer,2024-11
+ORD10292,2024-10-03,CUST1182,Cookware Set,Home & Kitchen,1,3355.57,0.1,588.76,East,Credit Card,Small Business,2024-10
+ORD10293,2024-12-29,CUST1098,Jacket,Clothing,5,14351.85,0.15,2089.01,East,Debit Card,Small Business,2024-12
+ORD10294,2024-04-27,CUST1100,Sofa,Furniture,3,92864.7,0.1,11072.67,West,UPI,Small Business,2024-04
+ORD10295,2024-07-11,CUST1047,Smartphone,Electronics,5,97550.51,0.1,5263.41,West,Debit Card,Consumer,2024-07
+ORD10296,2025-04-19,CUST1126,Coffee Table,Furniture,4,52166.05,0.0,8199.19,East,UPI,Consumer,2025-04
+ORD10297,2025-04-30,CUST1065,Office Chair,Furniture,2,27221.78,0.15,3907.53,West,UPI,Consumer,2025-04
+ORD10298,2025-10-27,CUST1155,Vacuum Cleaner,Home & Kitchen,3,33166.38,0.1,2393.21,East,Debit Card,Corporate,2025-10
+ORD10299,2025-04-29,CUST1122,Coffee Maker,Home & Kitchen,3,9840.68,0.0,1747.41,Central,Net Banking,Corporate,2025-04
+ORD10300,2024-03-17,CUST1059,Tablet,Electronics,4,92672.82,0.2,11035.13,West,UPI,Consumer,2024-03
+ORD10301,2025-11-04,CUST1109,Mixer,Home & Kitchen,5,33772.32,0.0,6441.81,Central,Debit Card,Small Business,2025-11
+ORD10302,2025-05-11,CUST1085,Coffee Maker,Home & Kitchen,2,13821.03,0.05,1401.79,West,Net Banking,Small Business,2025-05
+ORD10303,2025-04-27,CUST1141,Desk,Furniture,1,15126.21,0.1,1101.78,South,Debit Card,Small Business,2025-04
+ORD10304,2024-06-13,CUST1231,Cookware Set,Home & Kitchen,2,14177.92,0.1,2252.52,Central,Cash on Delivery,Consumer,2024-06
+ORD10305,2024-09-23,CUST1054,Cookware Set,Home & Kitchen,3,23061.23,0.0,4580.03,Central,Credit Card,Corporate,2024-09
+ORD10306,2025-07-11,CUST1250,T-Shirt,Clothing,5,5160.01,0.15,426.49,West,UPI,Small Business,2025-07
+ORD10307,2025-11-25,CUST1250,Coffee Maker,Home & Kitchen,4,34788.35,0.05,8182.55,West,Debit Card,Consumer,2025-11
+ORD10308,2025-12-31,CUST1082,Dress,Clothing,1,3326.78,0.05,690.78,West,Debit Card,Small Business,2025-12
+ORD10309,2024-04-25,CUST1173,Dress,Clothing,5,16052.2,0.05,4201.26,North,UPI,Consumer,2024-04
+ORD10310,2024-01-13,CUST1175,Laptop,Electronics,3,242788.82,0.05,27607.4,Central,Credit Card,Corporate,2024-01
+ORD10311,2024-07-22,CUST1194,T-Shirt,Clothing,2,3267.33,0.0,457.03,North,Debit Card,Corporate,2024-07
+ORD10312,2024-11-22,CUST1030,Dress,Clothing,2,8935.33,0.1,1882.62,East,UPI,Consumer,2024-11
+ORD10313,2024-07-06,CUST1128,Tablet,Electronics,5,198095.23,0.0,52974.27,North,UPI,Small Business,2024-07
+ORD10314,2024-09-16,CUST1158,Smartphone,Electronics,1,16249.9,0.1,1642.33,East,Debit Card,Small Business,2024-09
+ORD10315,2024-03-23,CUST1123,Sneakers,Clothing,5,30649.76,0.1,1416.56,South,UPI,Small Business,2024-03
+ORD10316,2024-07-02,CUST1111,Smartphone,Electronics,4,232327.61,0.0,51581.84,West,Credit Card,Small Business,2024-07
+ORD10317,2024-11-16,CUST1145,Headphones,Electronics,3,29514.93,0.0,5804.16,North,Net Banking,Consumer,2024-11
+ORD10318,2024-07-01,CUST1023,Coffee Maker,Home & Kitchen,1,6199.7,0.15,403.41,South,Credit Card,Corporate,2024-07
+ORD10319,2024-02-22,CUST1152,Dinner Set,Home & Kitchen,2,10008.0,0.0,2229.69,West,Net Banking,Small Business,2024-02
+ORD10320,2024-03-15,CUST1105,Bookshelf,Furniture,2,12513.83,0.0,2576.74,West,UPI,Small Business,2024-03
+ORD10321,2024-07-27,CUST1087,Cookware Set,Home & Kitchen,2,10960.26,0.1,1794.16,South,UPI,Corporate,2024-07
+ORD10322,2025-09-10,CUST1147,Tablet,Electronics,5,190471.76,0.2,33397.88,North,Debit Card,Corporate,2025-09
+ORD10323,2024-06-25,CUST1198,Jeans,Clothing,2,4275.77,0.15,488.56,West,Debit Card,Consumer,2024-06
+ORD10324,2025-12-29,CUST1120,Cookware Set,Home & Kitchen,2,13493.08,0.1,3117.36,South,Net Banking,Consumer,2025-12
+ORD10325,2025-03-27,CUST1175,T-Shirt,Clothing,1,1297.99,0.05,114.77,North,UPI,Consumer,2025-03
+ORD10326,2025-05-16,CUST1048,Dinner Set,Home & Kitchen,4,18560.1,0.2,574.65,West,UPI,Small Business,2025-05
+ORD10327,2024-01-13,CUST1210,Dress,Clothing,3,4621.89,0.05,337.26,Central,Net Banking,Small Business,2024-01
+ORD10328,2024-04-09,CUST1109,Smartphone,Electronics,1,20651.31,0.15,3585.05,Central,Net Banking,Corporate,2024-04
+ORD10329,2024-05-28,CUST1028,Sofa,Furniture,4,76129.35,0.1,8231.52,North,Cash on Delivery,Consumer,2024-05
+ORD10330,2025-07-18,CUST1044,T-Shirt,Clothing,1,831.4,0.15,152.9,Central,Credit Card,Corporate,2025-07
+ORD10331,2024-05-17,CUST1163,Jacket,Clothing,2,7790.94,0.0,817.06,North,Debit Card,Small Business,2024-05
+ORD10332,2025-01-12,CUST1188,Office Chair,Furniture,4,47608.76,0.0,8227.7,South,UPI,Small Business,2025-01
+ORD10333,2025-11-23,CUST1170,Mixer,Home & Kitchen,4,21603.42,0.2,758.5,East,UPI,Corporate,2025-11
+ORD10334,2025-06-02,CUST1244,Tablet,Electronics,5,97960.74,0.05,20601.66,North,Cash on Delivery,Small Business,2025-06
+ORD10335,2024-11-26,CUST1008,Smartwatch,Electronics,4,50451.23,0.15,1625.49,North,UPI,Consumer,2024-11
+ORD10336,2025-02-15,CUST1205,Smartwatch,Electronics,5,113688.71,0.0,14702.31,West,Cash on Delivery,Corporate,2025-02
+ORD10337,2025-03-09,CUST1075,Smartwatch,Electronics,1,24050.27,0.0,4476.9,West,UPI,Consumer,2025-03
+ORD10338,2024-10-27,CUST1083,Jeans,Clothing,1,2362.85,0.1,475.56,East,Net Banking,Consumer,2024-10
+ORD10339,2025-11-17,CUST1052,Bookshelf,Furniture,4,38273.24,0.1,7921.49,West,UPI,Small Business,2025-11
+ORD10340,2024-12-26,CUST1203,Sofa,Furniture,2,92099.98,0.0,7512.44,North,Credit Card,Corporate,2024-12
+ORD10341,2025-01-24,CUST1038,Smartphone,Electronics,5,104119.24,0.2,21080.19,South,Credit Card,Corporate,2025-01
+ORD10342,2025-03-03,CUST1237,Jacket,Clothing,3,12878.97,0.0,2177.94,East,Cash on Delivery,Consumer,2025-03
+ORD10343,2025-05-06,CUST1070,Cookware Set,Home & Kitchen,5,44322.93,0.1,5468.19,North,Cash on Delivery,Small Business,2025-05
+ORD10344,2024-05-18,CUST1101,Mixer,Home & Kitchen,3,11368.1,0.2,1408.6,North,Credit Card,Small Business,2024-05
+ORD10345,2025-07-24,CUST1125,Office Chair,Furniture,2,26180.92,0.0,6437.32,South,UPI,Small Business,2025-07
+ORD10346,2024-12-27,CUST1008,T-Shirt,Clothing,2,1884.64,0.2,166.9,West,UPI,Small Business,2024-12
+ORD10347,2024-03-26,CUST1044,Desk,Furniture,4,75831.4,0.1,15115.12,North,Net Banking,Corporate,2024-03
+ORD10348,2025-12-28,CUST1170,Smartwatch,Electronics,4,42132.64,0.0,8716.09,West,Credit Card,Small Business,2025-12
+ORD10349,2025-10-14,CUST1173,Bookshelf,Furniture,5,63496.53,0.0,10194.55,South,Cash on Delivery,Consumer,2025-10
+ORD10350,2025-02-07,CUST1117,Smartphone,Electronics,1,59167.47,0.15,6025.9,East,Debit Card,Consumer,2025-02
+ORD10351,2025-11-23,CUST1091,Desk,Furniture,1,14779.98,0.15,1148.41,South,Cash on Delivery,Consumer,2025-11
+ORD10352,2024-09-22,CUST1059,Vacuum Cleaner,Home & Kitchen,2,29653.67,0.2,900.31,East,UPI,Consumer,2024-09
+ORD10353,2025-08-02,CUST1197,Tablet,Electronics,1,11440.75,0.0,2470.17,East,Debit Card,Consumer,2025-08
+ORD10354,2024-10-29,CUST1247,Headphones,Electronics,3,13080.71,0.05,1741.17,South,Net Banking,Consumer,2024-10
+ORD10355,2024-04-18,CUST1221,Sneakers,Clothing,2,11285.05,0.15,1539.29,North,Debit Card,Small Business,2024-04
+ORD10356,2025-02-24,CUST1129,Sneakers,Clothing,1,2929.68,0.05,356.1,East,Debit Card,Small Business,2025-02
+ORD10357,2025-03-08,CUST1215,Smartwatch,Electronics,2,30780.89,0.15,4020.97,Central,Cash on Delivery,Small Business,2025-03
+ORD10358,2025-11-30,CUST1054,Jacket,Clothing,5,9298.39,0.15,255.73,Central,UPI,Corporate,2025-11
+ORD10359,2025-11-21,CUST1086,Bookshelf,Furniture,5,27139.14,0.05,2946.86,West,Cash on Delivery,Corporate,2025-11
+ORD10360,2024-11-01,CUST1030,Coffee Maker,Home & Kitchen,1,9313.08,0.15,1043.31,Central,UPI,Small Business,2024-11
+ORD10361,2025-06-11,CUST1248,Coffee Maker,Home & Kitchen,3,12430.48,0.2,1133.04,Central,Net Banking,Consumer,2025-06
+ORD10362,2024-09-10,CUST1009,Mixer,Home & Kitchen,2,5276.71,0.1,414.03,North,Debit Card,Corporate,2024-09
+ORD10363,2024-04-11,CUST1241,Cookware Set,Home & Kitchen,4,24524.75,0.1,1740.97,North,UPI,Small Business,2024-04
+ORD10364,2024-07-16,CUST1001,Smartwatch,Electronics,2,43883.01,0.1,8244.1,South,Net Banking,Corporate,2024-07
+ORD10365,2024-09-18,CUST1084,Cookware Set,Home & Kitchen,1,2246.86,0.0,334.94,West,Net Banking,Small Business,2024-09
+ORD10366,2024-07-10,CUST1065,Cookware Set,Home & Kitchen,4,27393.69,0.1,3617.74,North,Debit Card,Corporate,2024-07
+ORD10367,2025-02-22,CUST1232,Dress,Clothing,4,11876.35,0.05,802.11,South,UPI,Corporate,2025-02
+ORD10368,2024-06-16,CUST1083,Smartphone,Electronics,4,134583.69,0.1,19543.92,Central,UPI,Consumer,2024-06
+ORD10369,2025-10-20,CUST1204,Mixer,Home & Kitchen,5,28978.09,0.2,4430.23,East,Debit Card,Corporate,2025-10
+ORD10370,2024-11-08,CUST1229,Dinner Set,Home & Kitchen,4,19852.49,0.05,4700.73,East,Credit Card,Small Business,2024-11
+ORD10371,2024-04-22,CUST1012,Coffee Maker,Home & Kitchen,4,37929.31,0.1,2100.04,Central,Debit Card,Consumer,2024-04
+ORD10372,2024-03-09,CUST1118,Jeans,Clothing,1,2497.52,0.05,594.65,East,UPI,Corporate,2024-03
+ORD10373,2025-07-12,CUST1167,Vacuum Cleaner,Home & Kitchen,3,31027.06,0.1,1843.7,West,UPI,Consumer,2025-07
+ORD10374,2025-02-07,CUST1029,Dinner Set,Home & Kitchen,3,13242.5,0.15,1956.19,South,Credit Card,Consumer,2025-02
+ORD10375,2025-07-23,CUST1069,Bookshelf,Furniture,5,15240.12,0.2,466.72,West,UPI,Consumer,2025-07
+ORD10376,2025-08-05,CUST1131,Vacuum Cleaner,Home & Kitchen,1,15568.32,0.0,2863.65,South,Credit Card,Consumer,2025-08
+ORD10377,2024-06-02,CUST1171,Headphones,Electronics,4,14233.94,0.1,2604.18,East,Net Banking,Small Business,2024-06
+ORD10378,2025-08-18,CUST1227,Office Chair,Furniture,1,5888.34,0.0,1176.54,South,Net Banking,Corporate,2025-08
+ORD10379,2025-07-13,CUST1070,Headphones,Electronics,3,13785.82,0.1,2568.66,North,Debit Card,Small Business,2025-07
+ORD10380,2024-03-19,CUST1059,Smartphone,Electronics,1,62233.55,0.0,10568.31,East,Net Banking,Small Business,2024-03
+ORD10381,2024-10-27,CUST1068,Smartwatch,Electronics,1,18275.64,0.0,3755.59,North,UPI,Small Business,2024-10
+ORD10382,2024-09-18,CUST1176,Laptop,Electronics,1,46683.5,0.15,3044.14,North,Credit Card,Corporate,2024-09
+ORD10383,2025-01-01,CUST1015,Vacuum Cleaner,Home & Kitchen,3,19168.15,0.0,4627.92,West,Net Banking,Small Business,2025-01
+ORD10384,2025-01-11,CUST1041,Sofa,Furniture,3,93763.78,0.1,15720.28,South,Credit Card,Consumer,2025-01
+ORD10385,2024-02-16,CUST1063,Bookshelf,Furniture,5,46103.7,0.15,8079.43,North,UPI,Corporate,2024-02
+ORD10386,2024-11-09,CUST1161,Tablet,Electronics,2,26171.61,0.0,4495.97,East,Credit Card,Corporate,2024-11
+ORD10387,2025-03-18,CUST1063,Mixer,Home & Kitchen,2,7363.88,0.15,1414.58,Central,Debit Card,Corporate,2025-03
+ORD10388,2025-05-04,CUST1209,Office Chair,Furniture,3,39575.14,0.1,2322.73,North,Net Banking,Corporate,2025-05
+ORD10389,2025-07-02,CUST1137,T-Shirt,Clothing,1,1019.86,0.15,214.73,South,Debit Card,Consumer,2025-07
+ORD10390,2025-11-10,CUST1164,Smartphone,Electronics,3,131096.71,0.1,27756.93,South,Cash on Delivery,Small Business,2025-11
+ORD10391,2024-05-18,CUST1186,Tablet,Electronics,2,70311.14,0.15,6045.11,North,Net Banking,Corporate,2024-05
+ORD10392,2024-01-03,CUST1206,Desk,Furniture,4,32044.68,0.0,4364.73,South,UPI,Consumer,2024-01
+ORD10393,2024-01-21,CUST1242,Office Chair,Furniture,5,35367.0,0.0,4142.51,East,Net Banking,Small Business,2024-01
+ORD10394,2025-03-19,CUST1027,Dinner Set,Home & Kitchen,4,15025.61,0.05,1870.11,South,UPI,Consumer,2025-03
+ORD10395,2025-01-23,CUST1036,Dinner Set,Home & Kitchen,5,29922.61,0.05,7338.75,South,UPI,Corporate,2025-01
+ORD10396,2024-04-18,CUST1035,Desk,Furniture,1,11172.1,0.0,1771.29,North,Net Banking,Corporate,2024-04
+ORD10397,2025-04-01,CUST1029,Cookware Set,Home & Kitchen,3,13561.02,0.05,883.5,Central,Net Banking,Corporate,2025-04
+ORD10398,2025-03-25,CUST1229,Dinner Set,Home & Kitchen,5,13813.95,0.0,1110.62,West,Credit Card,Corporate,2025-03
+ORD10399,2025-09-25,CUST1138,Laptop,Electronics,3,163445.44,0.1,36175.79,West,Debit Card,Corporate,2025-09
+ORD10400,2024-05-06,CUST1147,Sofa,Furniture,3,73605.73,0.0,6738.34,West,Debit Card,Consumer,2024-05
+ORD10401,2024-06-23,CUST1234,Sofa,Furniture,1,30338.89,0.1,5591.03,North,Net Banking,Corporate,2024-06
+ORD10402,2024-07-23,CUST1048,Smartphone,Electronics,1,32304.21,0.1,4894.11,North,Net Banking,Consumer,2024-07
+ORD10403,2024-10-31,CUST1195,Desk,Furniture,2,17228.08,0.1,1169.05,South,UPI,Small Business,2024-10
+ORD10404,2025-01-21,CUST1207,Laptop,Electronics,1,38943.24,0.15,6314.62,Central,Net Banking,Small Business,2025-01
+ORD10405,2024-04-02,CUST1249,Mixer,Home & Kitchen,4,9197.58,0.1,1798.38,North,Debit Card,Small Business,2024-04
+ORD10406,2025-03-04,CUST1015,Sofa,Furniture,5,194604.91,0.0,48844.82,East,Debit Card,Consumer,2025-03
+ORD10407,2025-10-09,CUST1022,Sneakers,Clothing,2,6727.23,0.2,341.03,West,UPI,Small Business,2025-10
+ORD10408,2024-11-30,CUST1020,Dinner Set,Home & Kitchen,5,24062.31,0.05,3974.46,Central,Debit Card,Corporate,2024-11
+ORD10409,2025-07-25,CUST1116,Headphones,Electronics,3,9237.31,0.1,1107.52,East,Credit Card,Small Business,2025-07
+ORD10410,2024-12-13,CUST1159,T-Shirt,Clothing,3,4355.59,0.15,853.54,West,Credit Card,Consumer,2024-12
+ORD10411,2025-01-02,CUST1173,Dress,Clothing,4,4708.66,0.15,679.19,South,Cash on Delivery,Consumer,2025-01
+ORD10412,2024-09-21,CUST1127,Headphones,Electronics,4,30177.84,0.1,2383.33,West,Net Banking,Corporate,2024-09
+ORD10413,2025-05-04,CUST1229,Cookware Set,Home & Kitchen,3,11587.67,0.05,2518.7,Central,Credit Card,Corporate,2025-05
+ORD10414,2025-01-20,CUST1094,Jacket,Clothing,3,16691.67,0.0,3337.57,West,Credit Card,Small Business,2025-01
+ORD10415,2025-10-19,CUST1062,Dress,Clothing,2,5976.22,0.1,726.47,North,UPI,Small Business,2025-10
+ORD10416,2024-06-04,CUST1149,Headphones,Electronics,5,53816.33,0.05,6264.35,South,Net Banking,Small Business,2024-06
+ORD10417,2025-01-22,CUST1224,Smartwatch,Electronics,2,37862.58,0.1,7874.96,West,Credit Card,Consumer,2025-01
+ORD10418,2025-06-17,CUST1070,Dinner Set,Home & Kitchen,4,14103.64,0.0,2437.08,Central,Net Banking,Small Business,2025-06
+ORD10419,2024-12-31,CUST1187,Dress,Clothing,2,5640.4,0.15,639.04,Central,Net Banking,Corporate,2024-12
+ORD10420,2025-07-03,CUST1176,Vacuum Cleaner,Home & Kitchen,3,45066.33,0.15,7610.24,East,Cash on Delivery,Small Business,2025-07
+ORD10421,2024-09-09,CUST1013,Coffee Table,Furniture,3,12240.18,0.0,1077.99,North,Debit Card,Small Business,2024-09
+ORD10422,2024-06-14,CUST1159,Coffee Maker,Home & Kitchen,4,28339.71,0.1,2590.35,South,UPI,Small Business,2024-06
+ORD10423,2024-05-04,CUST1138,Dress,Clothing,2,5659.59,0.1,961.69,East,UPI,Consumer,2024-05
+ORD10424,2024-02-17,CUST1211,Coffee Maker,Home & Kitchen,2,16615.05,0.0,3252.7,East,Credit Card,Small Business,2024-02
+ORD10425,2024-04-22,CUST1170,Tablet,Electronics,5,141291.62,0.2,29137.66,West,UPI,Corporate,2024-04
+ORD10426,2025-12-22,CUST1120,T-Shirt,Clothing,5,7802.82,0.1,1408.46,East,Net Banking,Consumer,2025-12
+ORD10427,2024-03-04,CUST1071,Sofa,Furniture,1,39592.4,0.1,3961.52,West,UPI,Small Business,2024-03
+ORD10428,2025-10-15,CUST1178,Bookshelf,Furniture,2,20631.01,0.1,4383.54,West,Credit Card,Consumer,2025-10
+ORD10429,2024-07-02,CUST1090,T-Shirt,Clothing,4,3486.89,0.2,408.62,Central,Net Banking,Corporate,2024-07
+ORD10430,2024-05-29,CUST1148,Tablet,Electronics,2,69362.68,0.2,8783.96,Central,Credit Card,Corporate,2024-05
+ORD10431,2025-06-02,CUST1208,Cookware Set,Home & Kitchen,4,27419.1,0.0,5981.09,Central,Debit Card,Small Business,2025-06
+ORD10432,2024-08-21,CUST1209,Mixer,Home & Kitchen,1,3651.94,0.2,58.45,North,Net Banking,Corporate,2024-08
+ORD10433,2024-03-04,CUST1042,Sneakers,Clothing,5,15514.92,0.2,2690.21,Central,Debit Card,Corporate,2024-03
+ORD10434,2024-02-19,CUST1102,T-Shirt,Clothing,4,6104.93,0.0,1068.3,South,Cash on Delivery,Small Business,2024-02
+ORD10435,2024-10-22,CUST1236,Tablet,Electronics,5,132579.81,0.15,29307.07,East,Net Banking,Corporate,2024-10
+ORD10436,2024-02-05,CUST1101,Coffee Table,Furniture,1,7210.96,0.05,886.92,South,Cash on Delivery,Small Business,2024-02
+ORD10437,2024-10-28,CUST1096,Vacuum Cleaner,Home & Kitchen,2,17237.45,0.15,2910.29,Central,Credit Card,Corporate,2024-10
+ORD10438,2024-09-03,CUST1223,Headphones,Electronics,4,3931.29,0.05,310.39,South,UPI,Small Business,2024-09
+ORD10439,2025-11-18,CUST1018,Coffee Table,Furniture,2,15099.05,0.05,3133.07,East,Cash on Delivery,Consumer,2025-11
+ORD10440,2025-10-21,CUST1218,Dress,Clothing,5,7828.54,0.2,1471.01,East,Net Banking,Corporate,2025-10
+ORD10441,2024-11-22,CUST1249,Jacket,Clothing,4,21691.19,0.05,4992.14,East,Credit Card,Small Business,2024-11
+ORD10442,2024-08-16,CUST1134,Desk,Furniture,1,13654.64,0.1,3081.3,East,Net Banking,Consumer,2024-08
+ORD10443,2025-11-02,CUST1187,Sneakers,Clothing,4,18551.75,0.2,3644.76,West,Net Banking,Corporate,2025-11
+ORD10444,2025-08-30,CUST1166,Headphones,Electronics,5,16177.59,0.05,3933.39,North,Debit Card,Corporate,2025-08
+ORD10445,2024-09-11,CUST1069,Headphones,Electronics,4,39001.81,0.1,8347.33,West,UPI,Small Business,2024-09
+ORD10446,2025-02-09,CUST1132,Sofa,Furniture,5,112068.55,0.15,8677.89,Central,Net Banking,Small Business,2025-02
+ORD10447,2025-04-25,CUST1129,Coffee Table,Furniture,4,57366.04,0.05,6247.8,Central,UPI,Corporate,2025-04
+ORD10448,2024-11-10,CUST1218,Bookshelf,Furniture,5,56195.5,0.2,7417.15,East,Net Banking,Small Business,2024-11
+ORD10449,2025-12-22,CUST1145,Tablet,Electronics,1,25786.78,0.1,4333.49,Central,Credit Card,Consumer,2025-12
+ORD10450,2025-09-15,CUST1055,Sneakers,Clothing,5,31188.73,0.1,6162.23,North,Debit Card,Small Business,2025-09
+ORD10451,2025-11-22,CUST1158,Sofa,Furniture,4,129869.49,0.1,7149.13,North,UPI,Consumer,2025-11
+ORD10452,2024-05-19,CUST1225,Dress,Clothing,3,4616.99,0.15,325.96,Central,UPI,Consumer,2024-05
+ORD10453,2025-12-02,CUST1115,Bookshelf,Furniture,4,24215.87,0.05,5395.03,East,Debit Card,Small Business,2025-12
+ORD10454,2025-02-10,CUST1056,Cookware Set,Home & Kitchen,2,6635.25,0.1,1049.41,South,Net Banking,Consumer,2025-02
+ORD10455,2024-05-28,CUST1115,Coffee Maker,Home & Kitchen,1,8831.99,0.05,1291.38,South,Debit Card,Small Business,2024-05
+ORD10456,2025-01-05,CUST1244,Cookware Set,Home & Kitchen,4,24572.03,0.15,5330.47,West,Credit Card,Consumer,2025-01
+ORD10457,2024-04-14,CUST1228,T-Shirt,Clothing,5,4708.51,0.0,1050.99,West,Credit Card,Corporate,2024-04
+ORD10458,2025-08-31,CUST1191,Headphones,Electronics,3,6540.26,0.15,296.26,West,Credit Card,Corporate,2025-08
+ORD10459,2025-06-20,CUST1034,Jeans,Clothing,4,6001.09,0.05,784.85,East,Credit Card,Corporate,2025-06
+ORD10460,2024-05-31,CUST1005,Coffee Table,Furniture,4,56666.88,0.15,8107.8,East,Credit Card,Small Business,2024-05
+ORD10461,2024-10-08,CUST1175,Mixer,Home & Kitchen,3,20439.4,0.0,4347.56,South,Credit Card,Small Business,2024-10
+ORD10462,2025-01-12,CUST1149,Smartwatch,Electronics,1,9084.14,0.05,1893.52,North,Cash on Delivery,Consumer,2025-01
+ORD10463,2024-05-22,CUST1250,Dinner Set,Home & Kitchen,5,9717.3,0.1,996.89,South,Cash on Delivery,Small Business,2024-05
+ORD10464,2024-04-21,CUST1108,Sneakers,Clothing,1,5433.88,0.05,725.57,West,Debit Card,Corporate,2024-04
+ORD10465,2024-06-28,CUST1241,Headphones,Electronics,3,20613.07,0.05,3599.37,East,Net Banking,Consumer,2024-06
+ORD10466,2024-07-15,CUST1073,Jacket,Clothing,5,11891.53,0.0,3283.41,East,Credit Card,Consumer,2024-07
+ORD10467,2025-08-24,CUST1205,Bookshelf,Furniture,3,9151.17,0.1,600.8,East,Net Banking,Corporate,2025-08
+ORD10468,2024-09-03,CUST1031,Sofa,Furniture,2,31217.06,0.05,4120.77,West,UPI,Consumer,2024-09
+ORD10469,2025-11-24,CUST1170,Bookshelf,Furniture,1,14129.52,0.05,2515.43,Central,UPI,Corporate,2025-11
+ORD10470,2025-10-18,CUST1166,Office Chair,Furniture,1,15814.17,0.05,1649.61,North,Net Banking,Corporate,2025-10
+ORD10471,2024-09-25,CUST1241,Headphones,Electronics,5,15451.32,0.1,3049.73,Central,Debit Card,Corporate,2024-09
+ORD10472,2024-01-05,CUST1218,Tablet,Electronics,1,44982.48,0.05,8224.44,West,Debit Card,Corporate,2024-01
+ORD10473,2025-01-18,CUST1044,Vacuum Cleaner,Home & Kitchen,1,8983.48,0.1,527.24,East,Debit Card,Small Business,2025-01
+ORD10474,2024-05-01,CUST1176,Jeans,Clothing,3,7964.81,0.05,1374.99,West,Net Banking,Consumer,2024-05
+ORD10475,2024-05-20,CUST1198,Cookware Set,Home & Kitchen,2,18388.17,0.0,2776.24,South,Net Banking,Small Business,2024-05
+ORD10476,2025-01-22,CUST1173,Dress,Clothing,3,6883.26,0.0,1799.63,South,Cash on Delivery,Consumer,2025-01
+ORD10477,2025-08-05,CUST1248,Smartphone,Electronics,3,126278.8,0.05,15798.74,West,Debit Card,Small Business,2025-08
+ORD10478,2024-07-15,CUST1117,Coffee Table,Furniture,3,25296.64,0.0,3616.54,Central,Cash on Delivery,Corporate,2024-07
+ORD10479,2025-05-08,CUST1108,T-Shirt,Clothing,5,8308.36,0.0,2231.92,West,Net Banking,Corporate,2025-05
+ORD10480,2025-04-01,CUST1229,Office Chair,Furniture,2,16530.4,0.0,3132.42,South,Cash on Delivery,Corporate,2025-04
+ORD10481,2024-04-05,CUST1132,Mixer,Home & Kitchen,3,18778.08,0.15,3193.57,West,UPI,Consumer,2024-04
+ORD10482,2025-05-29,CUST1137,Coffee Maker,Home & Kitchen,3,17159.22,0.2,1545.06,West,Cash on Delivery,Small Business,2025-05
+ORD10483,2025-12-14,CUST1083,Sneakers,Clothing,1,5762.59,0.05,588.47,Central,Net Banking,Small Business,2025-12
+ORD10484,2025-01-02,CUST1239,Dinner Set,Home & Kitchen,1,4505.52,0.0,514.47,North,Credit Card,Corporate,2025-01
+ORD10485,2024-01-25,CUST1078,Coffee Table,Furniture,2,9837.8,0.05,2198.68,East,Cash on Delivery,Corporate,2024-01
+ORD10486,2025-05-17,CUST1209,Coffee Table,Furniture,3,18547.12,0.15,4027.51,South,Cash on Delivery,Consumer,2025-05
+ORD10487,2025-06-13,CUST1227,Coffee Table,Furniture,3,50930.49,0.0,9920.75,Central,Debit Card,Corporate,2025-06
+ORD10488,2024-10-24,CUST1076,Mixer,Home & Kitchen,4,9736.22,0.05,1091.18,West,Net Banking,Small Business,2024-10
+ORD10489,2024-09-19,CUST1191,Smartphone,Electronics,3,42091.3,0.1,4179.6,West,Cash on Delivery,Consumer,2024-09
+ORD10490,2025-06-03,CUST1069,T-Shirt,Clothing,5,7349.88,0.05,840.66,South,Cash on Delivery,Corporate,2025-06
+ORD10491,2025-01-15,CUST1037,Dress,Clothing,2,8115.51,0.1,1778.33,Central,Debit Card,Small Business,2025-01
+ORD10492,2024-03-04,CUST1165,Smartwatch,Electronics,4,72442.5,0.0,14082.76,East,Cash on Delivery,Consumer,2024-03
+ORD10493,2024-05-25,CUST1197,Dinner Set,Home & Kitchen,4,21038.62,0.05,1843.26,West,Net Banking,Small Business,2024-05
+ORD10494,2025-01-01,CUST1164,Smartphone,Electronics,5,110291.44,0.05,14333.72,North,Debit Card,Small Business,2025-01
+ORD10495,2024-02-19,CUST1082,Office Chair,Furniture,1,8126.91,0.0,1536.93,Central,Cash on Delivery,Small Business,2024-02
+ORD10496,2025-08-11,CUST1042,T-Shirt,Clothing,2,1937.23,0.0,538.46,North,Credit Card,Small Business,2025-08
+ORD10497,2025-03-16,CUST1085,Desk,Furniture,2,15488.77,0.15,2468.67,Central,Debit Card,Small Business,2025-03
+ORD10498,2024-05-23,CUST1016,Smartphone,Electronics,2,70666.64,0.05,9084.69,Central,Debit Card,Consumer,2024-05
+ORD10499,2025-08-29,CUST1209,T-Shirt,Clothing,4,4402.97,0.1,659.21,North,Debit Card,Consumer,2025-08
+ORD10500,2024-04-17,CUST1019,Dress,Clothing,2,3398.66,0.15,502.98,South,Debit Card,Corporate,2024-04
+ORD10501,2024-06-30,CUST1194,T-Shirt,Clothing,3,4995.96,0.05,988.18,North,Credit Card,Corporate,2024-06
+ORD10502,2024-10-24,CUST1040,Dinner Set,Home & Kitchen,1,3017.57,0.0,521.48,North,Net Banking,Consumer,2024-10
+ORD10503,2024-12-28,CUST1027,Coffee Table,Furniture,5,33818.05,0.1,7267.14,North,Credit Card,Corporate,2024-12
+ORD10504,2025-05-19,CUST1226,Smartphone,Electronics,1,34066.74,0.05,2222.39,West,Cash on Delivery,Corporate,2025-05
+ORD10505,2025-11-01,CUST1057,Laptop,Electronics,4,301112.48,0.0,41910.76,South,Net Banking,Small Business,2025-11
+ORD10506,2025-09-13,CUST1078,Jeans,Clothing,4,9221.9,0.1,1337.69,Central,Credit Card,Corporate,2025-09
+ORD10507,2025-11-15,CUST1164,Smartphone,Electronics,4,260806.19,0.0,65284.71,Central,Cash on Delivery,Consumer,2025-11
+ORD10508,2025-04-24,CUST1109,Laptop,Electronics,4,264604.44,0.2,18301.32,East,Debit Card,Consumer,2025-04
+ORD10509,2025-12-10,CUST1140,Smartwatch,Electronics,3,26543.78,0.1,1280.7,North,Net Banking,Small Business,2025-12
+ORD10510,2025-07-09,CUST1098,Sneakers,Clothing,4,8287.01,0.2,846.39,Central,Net Banking,Small Business,2025-07
+ORD10511,2024-09-01,CUST1031,Dinner Set,Home & Kitchen,3,14383.85,0.05,3462.77,East,UPI,Small Business,2024-09
+ORD10512,2024-07-19,CUST1029,Sneakers,Clothing,5,7519.86,0.2,926.06,North,Credit Card,Consumer,2024-07
+ORD10513,2025-08-30,CUST1075,Tablet,Electronics,1,24271.6,0.05,3847.28,East,Net Banking,Corporate,2025-08
+ORD10514,2024-04-20,CUST1129,Mixer,Home & Kitchen,3,20337.85,0.15,1889.15,North,Credit Card,Consumer,2024-04
+ORD10515,2024-07-06,CUST1163,Dinner Set,Home & Kitchen,5,23634.24,0.1,2787.28,Central,Debit Card,Consumer,2024-07
+ORD10516,2025-11-15,CUST1171,Dinner Set,Home & Kitchen,4,21447.57,0.05,5607.18,Central,Net Banking,Consumer,2025-11
+ORD10517,2024-07-18,CUST1042,Dinner Set,Home & Kitchen,5,17876.77,0.15,1193.26,South,Debit Card,Corporate,2024-07
+ORD10518,2025-07-04,CUST1179,T-Shirt,Clothing,1,861.2,0.0,78.72,West,Debit Card,Corporate,2025-07
+ORD10519,2025-01-03,CUST1170,Coffee Table,Furniture,2,29413.8,0.05,5893.41,West,UPI,Small Business,2025-01
+ORD10520,2024-09-23,CUST1103,Bookshelf,Furniture,4,34334.16,0.1,4050.21,Central,Cash on Delivery,Consumer,2024-09
+ORD10521,2024-02-15,CUST1053,Jeans,Clothing,4,10693.19,0.05,2617.35,North,Net Banking,Consumer,2024-02
+ORD10522,2025-09-25,CUST1011,Dinner Set,Home & Kitchen,3,12518.75,0.2,1817.99,West,UPI,Small Business,2025-09
+ORD10523,2024-02-23,CUST1029,Jacket,Clothing,4,9368.05,0.1,1069.13,East,UPI,Corporate,2024-02
+ORD10524,2025-02-17,CUST1244,Sneakers,Clothing,4,6972.32,0.2,699.66,Central,Net Banking,Small Business,2025-02
+ORD10525,2024-06-29,CUST1064,Sneakers,Clothing,3,21828.89,0.0,4426.81,West,Credit Card,Corporate,2024-06
+ORD10526,2025-10-11,CUST1185,Coffee Table,Furniture,1,11381.52,0.2,458.52,Central,Credit Card,Corporate,2025-10
+ORD10527,2025-10-05,CUST1171,Dinner Set,Home & Kitchen,4,11914.86,0.05,1132.29,South,Cash on Delivery,Consumer,2025-10
+ORD10528,2024-10-18,CUST1178,Desk,Furniture,1,17714.14,0.0,1829.79,West,Debit Card,Small Business,2024-10
+ORD10529,2025-07-12,CUST1187,Sneakers,Clothing,4,10335.37,0.05,942.52,West,Net Banking,Consumer,2025-07
+ORD10530,2025-06-25,CUST1158,Desk,Furniture,2,45433.25,0.05,7405.54,East,Credit Card,Corporate,2025-06
+ORD10531,2025-01-17,CUST1186,Smartwatch,Electronics,5,100640.33,0.0,21707.94,South,Credit Card,Consumer,2025-01
+ORD10532,2024-12-22,CUST1030,Office Chair,Furniture,3,38844.52,0.1,6258.98,North,Credit Card,Consumer,2024-12
+ORD10533,2025-06-24,CUST1161,Coffee Table,Furniture,3,43706.03,0.05,10370.35,East,Net Banking,Small Business,2025-06
+ORD10534,2024-05-14,CUST1171,Smartphone,Electronics,5,246747.41,0.0,26011.93,South,Cash on Delivery,Corporate,2024-05
+ORD10535,2025-08-02,CUST1123,Tablet,Electronics,4,184886.21,0.0,45130.26,South,Cash on Delivery,Consumer,2025-08
+ORD10536,2024-01-25,CUST1247,Smartphone,Electronics,2,99258.64,0.15,15265.16,North,Net Banking,Small Business,2024-01
+ORD10537,2025-03-08,CUST1009,Mixer,Home & Kitchen,4,27605.51,0.05,1804.47,South,Net Banking,Corporate,2025-03
+ORD10538,2024-09-07,CUST1039,Tablet,Electronics,2,64931.31,0.05,14930.79,South,Net Banking,Small Business,2024-09
+ORD10539,2025-06-01,CUST1140,Dress,Clothing,2,3486.5,0.0,548.57,Central,Net Banking,Small Business,2025-06
+ORD10540,2025-08-19,CUST1195,Headphones,Electronics,2,10421.25,0.0,1887.7,Central,Net Banking,Small Business,2025-08
+ORD10541,2025-09-05,CUST1226,Mixer,Home & Kitchen,5,18050.65,0.0,4756.5,North,UPI,Consumer,2025-09
+ORD10542,2025-01-03,CUST1217,Jeans,Clothing,3,3523.08,0.1,478.63,South,Cash on Delivery,Consumer,2025-01
+ORD10543,2024-05-13,CUST1239,Cookware Set,Home & Kitchen,1,8371.88,0.0,768.72,Central,Debit Card,Consumer,2024-05
+ORD10544,2025-03-19,CUST1063,Vacuum Cleaner,Home & Kitchen,3,51086.1,0.1,3083.13,North,Cash on Delivery,Small Business,2025-03
+ORD10545,2024-09-05,CUST1226,Dress,Clothing,4,9979.12,0.1,493.4,East,Credit Card,Corporate,2024-09
+ORD10546,2024-04-27,CUST1082,Mixer,Home & Kitchen,5,38986.87,0.0,3875.03,South,Credit Card,Corporate,2024-04
+ORD10547,2025-03-14,CUST1203,Jacket,Clothing,4,17501.8,0.0,2382.35,East,Debit Card,Small Business,2025-03
+ORD10548,2025-07-16,CUST1171,Sneakers,Clothing,5,38810.09,0.0,6204.43,East,Credit Card,Small Business,2025-07
+ORD10549,2024-02-06,CUST1154,Laptop,Electronics,3,247402.59,0.0,28759.34,East,Credit Card,Small Business,2024-02
+ORD10550,2025-10-23,CUST1016,Headphones,Electronics,5,27252.41,0.1,4325.24,West,Debit Card,Consumer,2025-10
+ORD10551,2025-05-03,CUST1065,Sneakers,Clothing,5,8876.26,0.05,781.24,East,Debit Card,Small Business,2025-05
+ORD10552,2025-04-10,CUST1088,Jacket,Clothing,1,4472.01,0.1,379.06,East,Debit Card,Corporate,2025-04
+ORD10553,2024-09-01,CUST1109,Desk,Furniture,4,75757.78,0.1,8417.61,North,Net Banking,Corporate,2024-09
+ORD10554,2025-09-20,CUST1092,Bookshelf,Furniture,5,49026.15,0.05,6175.39,North,Cash on Delivery,Consumer,2025-09
+ORD10555,2025-07-03,CUST1134,Smartphone,Electronics,2,54557.93,0.05,13317.76,Central,Debit Card,Corporate,2025-07
+ORD10556,2024-05-25,CUST1192,Smartphone,Electronics,5,316376.15,0.05,25558.26,North,Cash on Delivery,Consumer,2024-05
+ORD10557,2025-05-22,CUST1126,Jacket,Clothing,1,3268.06,0.0,276.19,East,Credit Card,Consumer,2025-05
+ORD10558,2024-06-30,CUST1243,Mixer,Home & Kitchen,3,14747.16,0.15,2209.56,North,UPI,Corporate,2024-06
+ORD10559,2024-12-10,CUST1125,Coffee Maker,Home & Kitchen,4,16916.52,0.15,1766.87,Central,Net Banking,Corporate,2024-12
+ORD10560,2025-06-25,CUST1249,Office Chair,Furniture,3,39001.41,0.0,4460.43,West,Credit Card,Consumer,2025-06
+ORD10561,2024-05-16,CUST1154,Sofa,Furniture,4,151983.99,0.1,27170.98,West,UPI,Small Business,2024-05
+ORD10562,2025-10-19,CUST1111,Headphones,Electronics,5,33874.41,0.05,5942.19,South,Net Banking,Consumer,2025-10
+ORD10563,2024-03-07,CUST1240,Smartwatch,Electronics,2,49862.72,0.0,5314.65,North,Net Banking,Small Business,2024-03
+ORD10564,2024-09-24,CUST1037,Headphones,Electronics,2,18590.28,0.15,2370.48,South,Cash on Delivery,Consumer,2024-09
+ORD10565,2025-05-01,CUST1085,Dinner Set,Home & Kitchen,4,17268.72,0.0,4754.29,Central,Credit Card,Small Business,2025-05
+ORD10566,2024-07-01,CUST1209,Tablet,Electronics,1,40634.35,0.0,5920.9,Central,Credit Card,Consumer,2024-07
+ORD10567,2025-11-28,CUST1099,Jacket,Clothing,4,16563.68,0.0,2996.22,South,Debit Card,Corporate,2025-11
+ORD10568,2025-01-01,CUST1062,Dinner Set,Home & Kitchen,3,15956.24,0.05,1019.01,North,Cash on Delivery,Small Business,2025-01
+ORD10569,2025-06-25,CUST1211,Jeans,Clothing,1,2936.78,0.1,508.98,North,UPI,Small Business,2025-06
+ORD10570,2025-07-07,CUST1017,Bookshelf,Furniture,2,24222.51,0.05,5432.27,Central,Net Banking,Small Business,2025-07
+ORD10571,2024-05-13,CUST1029,Coffee Table,Furniture,1,11764.09,0.2,347.06,North,UPI,Corporate,2024-05
+ORD10572,2024-03-15,CUST1166,T-Shirt,Clothing,3,3316.66,0.05,249.54,Central,Debit Card,Corporate,2024-03
+ORD10573,2025-12-26,CUST1059,Mixer,Home & Kitchen,3,10986.74,0.15,2380.28,North,Net Banking,Consumer,2025-12
+ORD10574,2024-08-24,CUST1104,Bookshelf,Furniture,4,40077.64,0.1,6920.21,East,UPI,Small Business,2024-08
+ORD10575,2024-10-24,CUST1117,Mixer,Home & Kitchen,4,28680.16,0.0,7001.13,North,Credit Card,Small Business,2024-10
+ORD10576,2025-01-23,CUST1048,Smartwatch,Electronics,3,41853.05,0.1,5741.39,East,Cash on Delivery,Small Business,2025-01
+ORD10577,2024-01-24,CUST1116,Headphones,Electronics,5,40909.57,0.2,1570.88,South,Credit Card,Corporate,2024-01
+ORD10578,2025-08-13,CUST1131,Sneakers,Clothing,3,10319.05,0.1,1767.4,Central,UPI,Corporate,2025-08
+ORD10579,2025-03-21,CUST1079,Bookshelf,Furniture,4,27782.86,0.1,6672.21,West,UPI,Consumer,2025-03
+ORD10580,2025-07-03,CUST1014,Smartphone,Electronics,5,108563.33,0.0,11331.58,East,Credit Card,Consumer,2025-07
+ORD10581,2024-01-22,CUST1035,Tablet,Electronics,5,173497.79,0.05,25095.04,Central,Credit Card,Corporate,2024-01
+ORD10582,2025-04-26,CUST1094,Cookware Set,Home & Kitchen,2,6197.79,0.0,1649.63,North,UPI,Consumer,2025-04
+ORD10583,2025-12-09,CUST1170,Tablet,Electronics,3,140482.97,0.0,16977.15,North,Credit Card,Consumer,2025-12
+ORD10584,2025-08-31,CUST1018,T-Shirt,Clothing,2,3379.0,0.0,351.66,North,UPI,Consumer,2025-08
+ORD10585,2024-06-09,CUST1028,Smartwatch,Electronics,2,28057.68,0.0,6419.76,South,UPI,Small Business,2024-06
+ORD10586,2024-02-25,CUST1113,Smartwatch,Electronics,2,46302.84,0.0,5462.58,Central,Credit Card,Corporate,2024-02
+ORD10587,2024-03-19,CUST1146,Jacket,Clothing,3,15377.73,0.1,2257.12,East,Credit Card,Corporate,2024-03
+ORD10588,2025-04-14,CUST1250,Smartwatch,Electronics,2,39598.26,0.2,6371.91,North,Cash on Delivery,Corporate,2025-04
+ORD10589,2025-06-04,CUST1175,Cookware Set,Home & Kitchen,3,25251.7,0.05,4278.45,West,Credit Card,Small Business,2025-06
+ORD10590,2024-03-05,CUST1182,Coffee Maker,Home & Kitchen,4,10945.62,0.15,302.31,North,UPI,Small Business,2024-03
+ORD10591,2024-10-12,CUST1221,Desk,Furniture,1,9849.83,0.05,1437.87,East,Cash on Delivery,Corporate,2024-10
+ORD10592,2025-02-05,CUST1247,Coffee Maker,Home & Kitchen,2,11835.18,0.15,1128.66,South,UPI,Corporate,2025-02
+ORD10593,2025-04-26,CUST1035,Sneakers,Clothing,3,16143.05,0.1,1126.29,South,Net Banking,Consumer,2025-04
+ORD10594,2025-06-11,CUST1236,Dinner Set,Home & Kitchen,5,31277.94,0.0,5483.19,East,Net Banking,Corporate,2025-06
+ORD10595,2024-06-19,CUST1017,Bookshelf,Furniture,4,18861.25,0.15,4044.97,North,Debit Card,Small Business,2024-06
+ORD10596,2025-03-27,CUST1206,Desk,Furniture,4,40226.63,0.05,5547.69,East,Credit Card,Corporate,2025-03
+ORD10597,2024-12-05,CUST1129,Vacuum Cleaner,Home & Kitchen,5,41032.17,0.15,6501.35,Central,Credit Card,Corporate,2024-12
+ORD10598,2025-04-05,CUST1135,Coffee Maker,Home & Kitchen,5,37641.79,0.0,10169.45,West,Debit Card,Corporate,2025-04
+ORD10599,2024-03-09,CUST1061,Laptop,Electronics,5,199492.9,0.15,10107.23,South,Credit Card,Consumer,2024-03
+ORD10600,2025-02-16,CUST1034,Mixer,Home & Kitchen,5,37510.35,0.05,7053.21,North,UPI,Consumer,2025-02
+ORD10601,2025-07-26,CUST1014,Desk,Furniture,2,36759.11,0.2,6398.47,West,Credit Card,Small Business,2025-07
+ORD10602,2024-03-14,CUST1115,Smartphone,Electronics,5,246767.29,0.05,21950.87,South,Debit Card,Consumer,2024-03
+ORD10603,2025-05-12,CUST1186,Dress,Clothing,4,16341.52,0.0,2840.29,South,Cash on Delivery,Corporate,2025-05
+ORD10604,2025-03-22,CUST1218,Desk,Furniture,1,12992.34,0.1,650.52,North,Debit Card,Corporate,2025-03
+ORD10605,2025-02-27,CUST1110,Tablet,Electronics,5,115974.87,0.05,9117.5,North,UPI,Consumer,2025-02
+ORD10606,2024-12-02,CUST1017,Smartphone,Electronics,4,140166.98,0.0,19838.65,Central,Credit Card,Corporate,2024-12
+ORD10607,2024-05-31,CUST1074,Bookshelf,Furniture,5,52093.57,0.1,11559.34,Central,UPI,Corporate,2024-05
+ORD10608,2024-01-14,CUST1177,Coffee Table,Furniture,5,28472.45,0.1,2427.35,Central,Cash on Delivery,Corporate,2024-01
+ORD10609,2024-06-03,CUST1015,Dinner Set,Home & Kitchen,3,14121.61,0.0,2016.69,West,Net Banking,Small Business,2024-06
+ORD10610,2024-04-01,CUST1177,Coffee Maker,Home & Kitchen,2,7686.09,0.05,1006.31,South,Net Banking,Small Business,2024-04
+ORD10611,2024-06-25,CUST1184,Smartphone,Electronics,3,176036.74,0.1,34755.8,East,Debit Card,Consumer,2024-06
+ORD10612,2024-10-28,CUST1100,Headphones,Electronics,4,37899.04,0.2,5102.81,Central,UPI,Consumer,2024-10
+ORD10613,2024-05-13,CUST1144,Coffee Table,Furniture,2,8775.17,0.1,1209.58,West,UPI,Corporate,2024-05
+ORD10614,2025-07-28,CUST1195,T-Shirt,Clothing,1,582.03,0.1,82.37,West,Cash on Delivery,Consumer,2025-07
+ORD10615,2025-07-09,CUST1161,T-Shirt,Clothing,4,4928.97,0.05,1193.26,Central,Credit Card,Corporate,2025-07
+ORD10616,2024-07-23,CUST1023,Mixer,Home & Kitchen,2,5010.38,0.0,759.53,North,Cash on Delivery,Corporate,2024-07
+ORD10617,2025-05-26,CUST1100,Dinner Set,Home & Kitchen,3,17707.92,0.05,3588.92,East,Credit Card,Consumer,2025-05
+ORD10618,2024-05-02,CUST1246,Sneakers,Clothing,4,8897.33,0.0,1295.17,Central,Debit Card,Small Business,2024-05
+ORD10619,2025-10-08,CUST1187,Mixer,Home & Kitchen,4,19419.29,0.15,876.33,Central,Debit Card,Small Business,2025-10
+ORD10620,2024-04-02,CUST1198,Headphones,Electronics,5,12692.24,0.1,2183.89,North,Credit Card,Consumer,2024-04
+ORD10621,2025-06-30,CUST1119,Bookshelf,Furniture,3,18534.99,0.1,4276.38,South,Cash on Delivery,Corporate,2025-06
+ORD10622,2025-10-18,CUST1195,Jeans,Clothing,2,2826.49,0.0,636.57,East,UPI,Small Business,2025-10
+ORD10623,2024-05-11,CUST1082,Smartwatch,Electronics,2,12213.72,0.05,2271.0,Central,Debit Card,Corporate,2024-05
+ORD10624,2024-09-23,CUST1191,Jeans,Clothing,2,5906.18,0.0,860.4,North,Cash on Delivery,Consumer,2024-09
+ORD10625,2025-04-13,CUST1212,Smartphone,Electronics,3,127986.25,0.0,28874.01,West,Net Banking,Corporate,2025-04
+ORD10626,2024-11-01,CUST1222,Jeans,Clothing,2,4494.22,0.05,782.6,West,UPI,Consumer,2024-11
+ORD10627,2025-01-09,CUST1190,Office Chair,Furniture,5,75398.66,0.05,9784.08,South,UPI,Small Business,2025-01
+ORD10628,2024-09-04,CUST1070,Vacuum Cleaner,Home & Kitchen,3,17839.79,0.0,4896.88,Central,UPI,Corporate,2024-09
+ORD10629,2024-12-17,CUST1204,Desk,Furniture,3,40042.56,0.15,7108.78,South,Debit Card,Corporate,2024-12
+ORD10630,2024-02-26,CUST1180,Sneakers,Clothing,2,13866.91,0.0,2709.06,Central,UPI,Consumer,2024-02
+ORD10631,2025-03-10,CUST1114,Smartphone,Electronics,1,25858.7,0.05,4805.65,Central,Credit Card,Corporate,2025-03
+ORD10632,2024-06-25,CUST1139,Bookshelf,Furniture,4,17117.93,0.0,2753.39,South,Credit Card,Corporate,2024-06
+ORD10633,2024-07-28,CUST1229,Smartwatch,Electronics,5,63558.54,0.1,6485.59,East,Credit Card,Small Business,2024-07
+ORD10634,2024-02-26,CUST1112,Mixer,Home & Kitchen,2,8498.44,0.0,1505.3,Central,Credit Card,Corporate,2024-02
+ORD10635,2024-09-06,CUST1076,Jacket,Clothing,3,9146.71,0.15,1274.54,South,Debit Card,Corporate,2024-09
+ORD10636,2024-10-08,CUST1218,Jacket,Clothing,4,25213.36,0.0,5461.79,West,Cash on Delivery,Consumer,2024-10
+ORD10637,2024-06-17,CUST1181,Dress,Clothing,5,22716.92,0.0,5085.11,South,Credit Card,Small Business,2024-06
+ORD10638,2025-12-10,CUST1065,Desk,Furniture,3,58958.52,0.05,5855.11,West,Debit Card,Corporate,2025-12
+ORD10639,2024-08-06,CUST1231,Tablet,Electronics,5,236647.08,0.05,21793.22,Central,Debit Card,Corporate,2024-08
+ORD10640,2025-08-24,CUST1101,Smartwatch,Electronics,5,101501.32,0.05,6522.01,North,Cash on Delivery,Consumer,2025-08
+ORD10641,2024-07-15,CUST1226,Jeans,Clothing,4,8082.49,0.05,1846.15,South,Net Banking,Small Business,2024-07
+ORD10642,2024-06-29,CUST1033,Coffee Table,Furniture,2,20583.93,0.05,5148.79,North,Net Banking,Small Business,2024-06
+ORD10643,2025-06-05,CUST1140,Coffee Table,Furniture,5,21158.0,0.05,2347.51,West,Credit Card,Consumer,2025-06
+ORD10644,2025-10-19,CUST1171,Jeans,Clothing,5,8311.23,0.05,1964.83,East,UPI,Small Business,2025-10
+ORD10645,2025-03-09,CUST1207,Smartphone,Electronics,4,212264.77,0.05,18927.41,West,Credit Card,Consumer,2025-03
+ORD10646,2025-11-16,CUST1170,Smartphone,Electronics,2,79019.81,0.0,21397.7,South,UPI,Corporate,2025-11
+ORD10647,2024-07-17,CUST1215,Office Chair,Furniture,4,55236.9,0.1,7023.17,South,UPI,Small Business,2024-07
+ORD10648,2025-11-19,CUST1124,Dress,Clothing,3,7018.25,0.1,1518.52,South,UPI,Small Business,2025-11
+ORD10649,2025-02-23,CUST1195,Jacket,Clothing,4,20229.86,0.2,1395.64,North,Credit Card,Consumer,2025-02
+ORD10650,2025-12-08,CUST1095,Vacuum Cleaner,Home & Kitchen,1,12208.4,0.0,1050.94,West,Credit Card,Small Business,2025-12
+ORD10651,2024-05-24,CUST1242,Dinner Set,Home & Kitchen,4,6841.36,0.05,977.22,Central,Net Banking,Small Business,2024-05
+ORD10652,2024-12-30,CUST1044,Jacket,Clothing,4,11260.85,0.05,2460.6,North,Cash on Delivery,Consumer,2024-12
+ORD10653,2024-02-11,CUST1041,Smartwatch,Electronics,2,20817.69,0.05,5415.2,Central,Net Banking,Corporate,2024-02
+ORD10654,2025-01-26,CUST1193,Coffee Table,Furniture,3,18159.56,0.2,363.83,West,UPI,Small Business,2025-01
+ORD10655,2024-02-27,CUST1185,Sneakers,Clothing,5,14713.34,0.0,1315.54,West,Net Banking,Corporate,2024-02
+ORD10656,2025-08-31,CUST1190,T-Shirt,Clothing,4,1926.86,0.1,129.85,Central,Debit Card,Consumer,2025-08
+ORD10657,2024-03-11,CUST1186,Smartwatch,Electronics,2,23817.83,0.1,5401.24,East,Net Banking,Small Business,2024-03
+ORD10658,2024-06-04,CUST1005,Mixer,Home & Kitchen,4,29607.02,0.05,3500.7,Central,Credit Card,Small Business,2024-06
+ORD10659,2025-01-21,CUST1170,Office Chair,Furniture,3,49526.93,0.05,12988.86,Central,Debit Card,Consumer,2025-01
+ORD10660,2025-03-11,CUST1172,Bookshelf,Furniture,5,21844.12,0.1,2113.6,Central,Credit Card,Consumer,2025-03
+ORD10661,2024-07-19,CUST1081,Mixer,Home & Kitchen,3,21933.29,0.05,2893.84,Central,Credit Card,Small Business,2024-07
+ORD10662,2024-01-17,CUST1027,Coffee Maker,Home & Kitchen,2,17850.33,0.2,2097.56,South,Cash on Delivery,Small Business,2024-01
+ORD10663,2024-03-21,CUST1039,Cookware Set,Home & Kitchen,2,7039.76,0.05,1197.77,West,Net Banking,Corporate,2024-03
+ORD10664,2024-11-02,CUST1152,Tablet,Electronics,4,44314.72,0.1,4008.36,Central,Credit Card,Corporate,2024-11
+ORD10665,2024-10-05,CUST1209,Coffee Maker,Home & Kitchen,1,8785.68,0.15,1677.52,North,Cash on Delivery,Consumer,2024-10
+ORD10666,2024-07-29,CUST1109,Dress,Clothing,4,4498.47,0.15,642.37,West,Cash on Delivery,Consumer,2024-07
+ORD10667,2024-04-12,CUST1124,Cookware Set,Home & Kitchen,2,15209.1,0.05,978.21,South,Debit Card,Corporate,2024-04
+ORD10668,2024-06-10,CUST1071,Desk,Furniture,2,38599.11,0.15,5562.95,West,Credit Card,Corporate,2024-06
+ORD10669,2024-06-06,CUST1004,Sofa,Furniture,3,129642.5,0.2,7717.14,West,UPI,Corporate,2024-06
+ORD10670,2025-04-07,CUST1088,T-Shirt,Clothing,4,2899.72,0.0,293.69,North,UPI,Small Business,2025-04
+ORD10671,2025-10-19,CUST1194,Jeans,Clothing,4,13526.39,0.0,1919.31,South,Cash on Delivery,Corporate,2025-10
+ORD10672,2025-05-17,CUST1231,Cookware Set,Home & Kitchen,1,3539.53,0.1,589.21,South,Credit Card,Corporate,2025-05
+ORD10673,2025-11-20,CUST1101,Jacket,Clothing,2,9686.44,0.15,325.18,South,Debit Card,Small Business,2025-11
+ORD10674,2025-06-02,CUST1013,Coffee Table,Furniture,5,28331.49,0.0,4237.38,South,Cash on Delivery,Corporate,2025-06
+ORD10675,2025-12-31,CUST1205,Desk,Furniture,4,79506.22,0.0,12898.2,East,Net Banking,Corporate,2025-12
+ORD10676,2024-06-16,CUST1176,Smartwatch,Electronics,3,56382.24,0.15,4275.57,East,Cash on Delivery,Consumer,2024-06
+ORD10677,2024-08-28,CUST1099,Bookshelf,Furniture,5,19464.79,0.05,3891.92,North,UPI,Corporate,2024-08
+ORD10678,2025-06-17,CUST1111,Jacket,Clothing,4,16183.65,0.0,4098.45,East,Debit Card,Small Business,2025-06
+ORD10679,2025-11-23,CUST1237,Jeans,Clothing,4,9765.28,0.15,371.23,West,Net Banking,Corporate,2025-11
+ORD10680,2025-12-30,CUST1011,Laptop,Electronics,5,314277.6,0.0,41529.19,Central,Credit Card,Corporate,2025-12
+ORD10681,2024-03-10,CUST1041,Dinner Set,Home & Kitchen,3,12406.37,0.05,1510.96,West,UPI,Corporate,2024-03
+ORD10682,2025-01-29,CUST1070,Vacuum Cleaner,Home & Kitchen,4,46770.23,0.0,12419.79,Central,Debit Card,Corporate,2025-01
+ORD10683,2025-08-06,CUST1165,Office Chair,Furniture,4,35693.6,0.0,7452.17,North,Cash on Delivery,Consumer,2025-08
+ORD10684,2025-04-22,CUST1243,Vacuum Cleaner,Home & Kitchen,2,23275.1,0.1,1426.52,South,Credit Card,Small Business,2025-04
+ORD10685,2025-09-01,CUST1156,Mixer,Home & Kitchen,1,7994.77,0.0,1575.03,South,Net Banking,Consumer,2025-09
+ORD10686,2024-07-07,CUST1091,Mixer,Home & Kitchen,4,10495.51,0.15,2027.07,South,Net Banking,Small Business,2024-07
+ORD10687,2025-07-18,CUST1143,Desk,Furniture,5,47209.53,0.0,7427.91,South,Debit Card,Consumer,2025-07
+ORD10688,2025-06-06,CUST1097,Coffee Maker,Home & Kitchen,3,21014.79,0.15,3111.84,South,Debit Card,Small Business,2025-06
+ORD10689,2024-12-03,CUST1123,Laptop,Electronics,2,165274.07,0.0,40387.67,North,Debit Card,Small Business,2024-12
+ORD10690,2024-02-20,CUST1130,Desk,Furniture,3,59342.06,0.05,4183.0,South,Cash on Delivery,Consumer,2024-02
+ORD10691,2025-02-18,CUST1010,Coffee Table,Furniture,2,9065.7,0.05,1988.6,South,Cash on Delivery,Corporate,2025-02
+ORD10692,2024-08-05,CUST1189,Cookware Set,Home & Kitchen,1,3764.68,0.2,535.95,Central,Net Banking,Corporate,2024-08
+ORD10693,2024-05-02,CUST1144,Office Chair,Furniture,2,17081.2,0.05,1495.46,North,Net Banking,Small Business,2024-05
+ORD10694,2024-05-28,CUST1066,Dinner Set,Home & Kitchen,5,25823.6,0.05,3986.15,East,Credit Card,Corporate,2024-05
+ORD10695,2024-07-17,CUST1064,Office Chair,Furniture,3,45329.0,0.05,6877.76,Central,Debit Card,Corporate,2024-07
+ORD10696,2024-09-27,CUST1094,Dinner Set,Home & Kitchen,2,8221.54,0.05,1412.42,South,Credit Card,Consumer,2024-09
+ORD10697,2025-02-10,CUST1169,Mixer,Home & Kitchen,5,36414.45,0.0,3328.3,Central,Cash on Delivery,Corporate,2025-02
+ORD10698,2024-08-03,CUST1205,Sneakers,Clothing,1,7590.1,0.05,1379.65,South,Net Banking,Small Business,2024-08
+ORD10699,2025-07-07,CUST1135,Cookware Set,Home & Kitchen,4,25218.72,0.1,4599.6,South,Cash on Delivery,Consumer,2025-07
+ORD10700,2025-03-01,CUST1180,Sneakers,Clothing,1,3141.64,0.15,691.31,North,Net Banking,Small Business,2025-03
+ORD10701,2025-08-21,CUST1002,Office Chair,Furniture,5,53226.3,0.15,8950.29,West,Net Banking,Small Business,2025-08
+ORD10702,2025-09-19,CUST1237,Mixer,Home & Kitchen,1,3942.18,0.05,1001.69,North,Debit Card,Corporate,2025-09
+ORD10703,2025-06-19,CUST1202,T-Shirt,Clothing,4,3132.19,0.0,553.5,East,Cash on Delivery,Small Business,2025-06
+ORD10704,2025-12-30,CUST1115,Cookware Set,Home & Kitchen,1,3825.68,0.05,876.23,West,Debit Card,Consumer,2025-12
+ORD10705,2024-06-26,CUST1215,Headphones,Electronics,3,8035.92,0.05,976.07,East,Debit Card,Small Business,2024-06
+ORD10706,2025-03-30,CUST1160,Cookware Set,Home & Kitchen,5,36666.1,0.2,1874.53,West,Cash on Delivery,Corporate,2025-03
+ORD10707,2024-04-21,CUST1030,Smartwatch,Electronics,5,32205.61,0.05,3225.73,West,UPI,Small Business,2024-04
+ORD10708,2025-12-28,CUST1107,Mixer,Home & Kitchen,1,4826.19,0.0,794.86,Central,Cash on Delivery,Consumer,2025-12
+ORD10709,2025-04-08,CUST1169,Smartwatch,Electronics,4,25016.37,0.0,2826.52,South,Credit Card,Consumer,2025-04
+ORD10710,2024-12-01,CUST1188,Smartwatch,Electronics,5,89300.5,0.0,15280.51,East,UPI,Small Business,2024-12
+ORD10711,2024-02-28,CUST1097,Sneakers,Clothing,2,7053.92,0.1,1268.71,East,Credit Card,Small Business,2024-02
+ORD10712,2024-08-16,CUST1082,Dress,Clothing,2,9141.52,0.0,2158.68,West,Cash on Delivery,Consumer,2024-08
+ORD10713,2024-04-15,CUST1032,Desk,Furniture,4,41494.01,0.05,8918.14,South,Debit Card,Consumer,2024-04
+ORD10714,2025-10-19,CUST1009,Tablet,Electronics,1,40490.77,0.1,5661.23,North,Net Banking,Consumer,2025-10
+ORD10715,2024-03-22,CUST1242,Vacuum Cleaner,Home & Kitchen,2,31631.64,0.0,4904.94,North,UPI,Small Business,2024-03
+ORD10716,2024-11-15,CUST1102,Mixer,Home & Kitchen,3,21787.78,0.05,3959.03,Central,Credit Card,Corporate,2024-11
+ORD10717,2025-04-06,CUST1097,Dinner Set,Home & Kitchen,1,5106.99,0.15,218.88,West,Cash on Delivery,Consumer,2025-04
+ORD10718,2025-07-10,CUST1137,Bookshelf,Furniture,4,32524.22,0.1,7893.57,South,UPI,Corporate,2025-07
+ORD10719,2024-09-09,CUST1030,Headphones,Electronics,4,7145.8,0.15,487.71,North,Credit Card,Corporate,2024-09
+ORD10720,2025-11-05,CUST1055,Headphones,Electronics,1,7133.87,0.1,1613.83,North,Credit Card,Consumer,2025-11
+ORD10721,2025-09-13,CUST1069,Sofa,Furniture,4,151666.27,0.15,11563.29,South,Credit Card,Corporate,2025-09
+ORD10722,2025-03-29,CUST1118,T-Shirt,Clothing,2,1744.29,0.1,103.16,East,Net Banking,Small Business,2025-03
+ORD10723,2025-04-28,CUST1194,Office Chair,Furniture,2,26100.23,0.15,4964.83,East,Credit Card,Corporate,2025-04
+ORD10724,2025-11-29,CUST1222,Vacuum Cleaner,Home & Kitchen,4,28658.72,0.0,7299.57,South,Debit Card,Small Business,2025-11
+ORD10725,2024-10-01,CUST1005,Bookshelf,Furniture,1,13583.71,0.0,3035.61,East,Debit Card,Small Business,2024-10
+ORD10726,2025-11-12,CUST1157,Bookshelf,Furniture,3,30168.51,0.05,5011.08,West,UPI,Consumer,2025-11
+ORD10727,2025-06-21,CUST1096,Coffee Maker,Home & Kitchen,1,13535.74,0.0,3284.15,West,Net Banking,Corporate,2025-06
+ORD10728,2025-11-03,CUST1107,Tablet,Electronics,5,157361.49,0.05,37121.94,North,Debit Card,Corporate,2025-11
+ORD10729,2025-10-27,CUST1176,Vacuum Cleaner,Home & Kitchen,2,11088.25,0.05,2901.01,North,UPI,Corporate,2025-10
+ORD10730,2025-02-28,CUST1072,Smartphone,Electronics,2,123826.51,0.05,25537.96,West,Credit Card,Consumer,2025-02
+ORD10731,2024-10-04,CUST1051,Office Chair,Furniture,2,28462.36,0.1,4875.85,South,UPI,Consumer,2024-10
+ORD10732,2024-08-13,CUST1051,Sofa,Furniture,3,69520.24,0.0,12072.89,South,Credit Card,Small Business,2024-08
+ORD10733,2025-03-07,CUST1192,Office Chair,Furniture,2,15946.72,0.2,2284.87,North,Debit Card,Small Business,2025-03
+ORD10734,2024-04-30,CUST1094,Vacuum Cleaner,Home & Kitchen,4,62360.16,0.2,12652.73,West,Net Banking,Consumer,2024-04
+ORD10735,2024-01-24,CUST1099,Vacuum Cleaner,Home & Kitchen,1,6181.52,0.05,693.3,West,Debit Card,Small Business,2024-01
+ORD10736,2025-12-20,CUST1074,Sneakers,Clothing,4,28171.92,0.0,7465.92,North,Debit Card,Corporate,2025-12
+ORD10737,2025-05-20,CUST1078,Smartphone,Electronics,3,146645.44,0.05,37915.51,North,UPI,Consumer,2025-05
+ORD10738,2025-02-08,CUST1027,Headphones,Electronics,2,15131.48,0.05,3275.15,South,Debit Card,Corporate,2025-02
+ORD10739,2025-05-20,CUST1244,Jeans,Clothing,5,10408.13,0.1,1902.98,East,Cash on Delivery,Small Business,2025-05
+ORD10740,2025-09-02,CUST1091,Jeans,Clothing,5,8071.85,0.05,2041.79,North,Credit Card,Small Business,2025-09
+ORD10741,2025-06-06,CUST1087,Laptop,Electronics,5,229237.57,0.2,26888.21,North,Credit Card,Consumer,2025-06
+ORD10742,2024-12-06,CUST1093,Headphones,Electronics,5,6564.72,0.15,197.97,West,Net Banking,Corporate,2024-12
+ORD10743,2025-11-11,CUST1249,Dinner Set,Home & Kitchen,2,8949.47,0.15,622.33,East,UPI,Consumer,2025-11
+ORD10744,2025-01-05,CUST1035,Coffee Maker,Home & Kitchen,3,35962.08,0.1,2748.97,West,Net Banking,Corporate,2025-01
+ORD10745,2024-03-09,CUST1216,Desk,Furniture,3,31205.47,0.1,7236.05,North,Credit Card,Corporate,2024-03
+ORD10746,2024-09-12,CUST1224,Dinner Set,Home & Kitchen,5,18994.56,0.0,5178.27,West,UPI,Corporate,2024-09
+ORD10747,2024-11-20,CUST1214,Vacuum Cleaner,Home & Kitchen,3,34432.96,0.2,5142.6,North,Credit Card,Corporate,2024-11
+ORD10748,2025-06-11,CUST1227,Cookware Set,Home & Kitchen,4,18291.06,0.1,1288.09,South,Credit Card,Consumer,2025-06
+ORD10749,2024-02-26,CUST1235,Sneakers,Clothing,1,4593.56,0.15,986.39,North,Credit Card,Corporate,2024-02
+ORD10750,2025-10-24,CUST1190,Dinner Set,Home & Kitchen,5,22392.34,0.05,3512.92,North,Credit Card,Consumer,2025-10
+ORD10751,2025-09-23,CUST1101,Laptop,Electronics,1,69643.45,0.2,13348.52,South,Cash on Delivery,Consumer,2025-09
+ORD10752,2025-03-20,CUST1222,Smartwatch,Electronics,5,122562.22,0.0,28886.16,North,Debit Card,Corporate,2025-03
+ORD10753,2024-08-15,CUST1240,Mixer,Home & Kitchen,4,21030.79,0.05,4142.48,North,UPI,Corporate,2024-08
+ORD10754,2024-09-15,CUST1212,Dinner Set,Home & Kitchen,1,4968.5,0.1,244.6,North,UPI,Consumer,2024-09
+ORD10755,2024-06-30,CUST1199,Office Chair,Furniture,5,71918.49,0.15,4828.56,South,Debit Card,Small Business,2024-06
+ORD10756,2024-04-18,CUST1191,Coffee Table,Furniture,4,30981.51,0.0,3692.87,East,UPI,Small Business,2024-04
+ORD10757,2024-08-14,CUST1064,Dinner Set,Home & Kitchen,2,7194.46,0.2,782.1,West,Credit Card,Corporate,2024-08
+ORD10758,2025-03-08,CUST1240,Coffee Maker,Home & Kitchen,4,21699.88,0.0,6073.63,West,Debit Card,Small Business,2025-03
+ORD10759,2024-05-09,CUST1084,T-Shirt,Clothing,5,4449.43,0.1,269.18,West,Cash on Delivery,Corporate,2024-05
+ORD10760,2025-05-18,CUST1194,Vacuum Cleaner,Home & Kitchen,3,17034.45,0.15,2057.33,East,Net Banking,Small Business,2025-05
+ORD10761,2025-04-27,CUST1139,Tablet,Electronics,2,80523.13,0.0,12942.09,West,Cash on Delivery,Small Business,2025-04
+ORD10762,2024-06-19,CUST1015,Desk,Furniture,4,29276.4,0.1,2505.32,East,Net Banking,Corporate,2024-06
+ORD10763,2025-01-05,CUST1163,Jacket,Clothing,4,24486.18,0.05,3525.56,Central,Net Banking,Corporate,2025-01
+ORD10764,2024-04-04,CUST1226,Vacuum Cleaner,Home & Kitchen,3,16508.31,0.05,2251.37,East,Cash on Delivery,Consumer,2024-04
+ORD10765,2024-06-04,CUST1142,Smartphone,Electronics,5,152457.02,0.0,15743.68,West,UPI,Corporate,2024-06
+ORD10766,2024-10-06,CUST1102,Office Chair,Furniture,3,26591.35,0.0,5836.44,South,Debit Card,Corporate,2024-10
+ORD10767,2025-01-14,CUST1199,Laptop,Electronics,4,345713.06,0.0,32671.43,Central,Credit Card,Small Business,2025-01
+ORD10768,2024-07-24,CUST1210,Coffee Table,Furniture,5,21063.46,0.2,2248.28,West,Credit Card,Corporate,2024-07
+ORD10769,2024-10-31,CUST1098,Jacket,Clothing,4,20757.77,0.05,4505.85,South,UPI,Consumer,2024-10
+ORD10770,2025-05-25,CUST1206,Smartphone,Electronics,4,112108.96,0.15,11587.21,Central,Credit Card,Corporate,2025-05
+ORD10771,2025-10-29,CUST1197,Smartwatch,Electronics,4,15519.66,0.05,2765.8,East,Cash on Delivery,Small Business,2025-10
+ORD10772,2025-04-15,CUST1007,Dress,Clothing,4,10556.29,0.0,1592.21,Central,Credit Card,Corporate,2025-04
+ORD10773,2024-08-21,CUST1025,Coffee Maker,Home & Kitchen,3,32092.51,0.1,2514.69,West,Cash on Delivery,Consumer,2024-08
+ORD10774,2024-05-26,CUST1028,Coffee Maker,Home & Kitchen,3,41107.43,0.0,6579.9,Central,Debit Card,Small Business,2024-05
+ORD10775,2024-04-14,CUST1210,Sneakers,Clothing,2,5958.15,0.05,991.66,East,Credit Card,Corporate,2024-04
+ORD10776,2025-12-13,CUST1111,Office Chair,Furniture,4,22557.23,0.1,2594.11,South,Net Banking,Consumer,2025-12
+ORD10777,2024-01-06,CUST1236,Coffee Table,Furniture,5,55224.57,0.1,9187.08,Central,Debit Card,Small Business,2024-01
+ORD10778,2025-07-22,CUST1042,Laptop,Electronics,1,73256.71,0.05,6653.43,South,UPI,Small Business,2025-07
+ORD10779,2024-11-18,CUST1190,Headphones,Electronics,5,46435.02,0.2,6949.82,South,Debit Card,Small Business,2024-11
+ORD10780,2024-03-19,CUST1236,T-Shirt,Clothing,5,6272.59,0.05,852.87,North,UPI,Small Business,2024-03
+ORD10781,2024-07-23,CUST1149,Sneakers,Clothing,5,28302.92,0.05,7052.6,South,Net Banking,Consumer,2024-07
+ORD10782,2024-08-26,CUST1046,Coffee Table,Furniture,3,36693.23,0.1,5656.26,South,UPI,Consumer,2024-08
+ORD10783,2024-08-04,CUST1011,Sofa,Furniture,4,113531.03,0.15,8514.51,West,Net Banking,Corporate,2024-08
+ORD10784,2024-06-28,CUST1159,Sneakers,Clothing,1,6417.45,0.0,1104.72,East,Cash on Delivery,Small Business,2024-06
+ORD10785,2025-01-30,CUST1007,T-Shirt,Clothing,2,2533.0,0.1,117.71,East,Credit Card,Corporate,2025-01
+ORD10786,2025-03-14,CUST1119,Mixer,Home & Kitchen,1,4713.19,0.05,1185.38,West,UPI,Consumer,2025-03
+ORD10787,2025-10-16,CUST1223,Smartphone,Electronics,5,186431.09,0.05,41510.85,North,Cash on Delivery,Corporate,2025-10
+ORD10788,2025-09-12,CUST1031,Jeans,Clothing,3,7061.95,0.1,1332.03,Central,Credit Card,Small Business,2025-09
+ORD10789,2025-02-25,CUST1224,Tablet,Electronics,3,50840.6,0.0,6575.28,East,Net Banking,Small Business,2025-02
+ORD10790,2024-12-02,CUST1042,Tablet,Electronics,1,38994.9,0.1,6697.41,West,Debit Card,Small Business,2024-12
+ORD10791,2025-06-11,CUST1145,Coffee Table,Furniture,3,25921.36,0.15,3735.62,East,Net Banking,Consumer,2025-06
+ORD10792,2024-03-19,CUST1073,Sofa,Furniture,4,194659.02,0.0,22951.04,South,Cash on Delivery,Consumer,2024-03
+ORD10793,2024-08-13,CUST1230,Desk,Furniture,2,35215.19,0.15,1935.45,North,Net Banking,Corporate,2024-08
+ORD10794,2025-01-28,CUST1184,Mixer,Home & Kitchen,2,13435.34,0.0,3049.18,North,Cash on Delivery,Consumer,2025-01
+ORD10795,2024-08-08,CUST1208,Office Chair,Furniture,5,58462.44,0.05,14813.48,East,Cash on Delivery,Small Business,2024-08
+ORD10796,2024-06-09,CUST1031,Sneakers,Clothing,2,8785.15,0.2,1181.38,East,Cash on Delivery,Corporate,2024-06
+ORD10797,2025-10-08,CUST1118,Vacuum Cleaner,Home & Kitchen,1,19952.74,0.0,3588.18,North,Net Banking,Small Business,2025-10
+ORD10798,2025-01-28,CUST1099,Office Chair,Furniture,1,13212.24,0.05,2638.73,West,Credit Card,Consumer,2025-01
+ORD10799,2025-11-02,CUST1138,Jeans,Clothing,3,4848.48,0.2,752.78,East,Debit Card,Consumer,2025-11
+ORD10800,2024-07-22,CUST1213,Dress,Clothing,5,21211.66,0.1,3245.72,East,Debit Card,Corporate,2024-07
+ORD10801,2025-05-26,CUST1177,Coffee Maker,Home & Kitchen,2,14952.52,0.05,3436.78,North,Cash on Delivery,Consumer,2025-05
+ORD10802,2025-09-19,CUST1024,Coffee Table,Furniture,1,13189.6,0.05,1994.8,North,Credit Card,Consumer,2025-09
+ORD10803,2024-02-04,CUST1191,Desk,Furniture,2,14349.94,0.15,497.84,West,Cash on Delivery,Consumer,2024-02
+ORD10804,2024-12-18,CUST1140,Jacket,Clothing,2,10036.12,0.2,515.14,South,Debit Card,Small Business,2024-12
+ORD10805,2024-01-29,CUST1194,Jacket,Clothing,1,5736.18,0.0,717.78,Central,Net Banking,Consumer,2024-01
+ORD10806,2024-03-17,CUST1229,Cookware Set,Home & Kitchen,4,26649.76,0.15,2680.26,South,UPI,Corporate,2024-03
+ORD10807,2024-11-21,CUST1107,T-Shirt,Clothing,5,8520.25,0.0,2258.36,Central,Debit Card,Small Business,2024-11
+ORD10808,2025-07-26,CUST1092,Smartphone,Electronics,2,75527.11,0.2,9198.5,North,UPI,Consumer,2025-07
+ORD10809,2025-03-24,CUST1077,Laptop,Electronics,2,121725.46,0.1,23743.08,Central,Cash on Delivery,Consumer,2025-03
+ORD10810,2025-03-14,CUST1110,Dinner Set,Home & Kitchen,1,2630.59,0.1,311.09,Central,Cash on Delivery,Consumer,2025-03
+ORD10811,2025-11-06,CUST1006,Cookware Set,Home & Kitchen,1,4358.79,0.05,862.14,West,Net Banking,Consumer,2025-11
+ORD10812,2024-09-26,CUST1056,Tablet,Electronics,2,42562.75,0.1,1965.25,West,UPI,Consumer,2024-09
+ORD10813,2025-01-21,CUST1217,Sneakers,Clothing,4,23492.29,0.05,5817.08,East,UPI,Corporate,2025-01
+ORD10814,2024-03-31,CUST1141,Dress,Clothing,2,8136.76,0.1,1033.86,North,Net Banking,Corporate,2024-03
+ORD10815,2025-08-28,CUST1227,Jacket,Clothing,3,16964.82,0.05,3959.25,West,Cash on Delivery,Consumer,2025-08
+ORD10816,2025-03-23,CUST1203,T-Shirt,Clothing,1,1130.46,0.1,264.41,North,UPI,Corporate,2025-03
+ORD10817,2025-07-08,CUST1119,Coffee Table,Furniture,4,27422.99,0.1,6370.75,East,Credit Card,Consumer,2025-07
+ORD10818,2025-08-22,CUST1153,Jacket,Clothing,1,2285.47,0.0,515.83,Central,Credit Card,Small Business,2025-08
+ORD10819,2025-07-01,CUST1186,Mixer,Home & Kitchen,3,14538.83,0.1,3033.85,West,Debit Card,Corporate,2025-07
+ORD10820,2024-05-20,CUST1146,Vacuum Cleaner,Home & Kitchen,3,39506.94,0.15,5426.88,North,Credit Card,Consumer,2024-05
+ORD10821,2025-02-18,CUST1198,Sofa,Furniture,2,56641.37,0.15,10553.81,East,Debit Card,Small Business,2025-02
+ORD10822,2024-03-11,CUST1143,Jacket,Clothing,2,12985.97,0.0,3356.19,South,Credit Card,Consumer,2024-03
+ORD10823,2025-08-28,CUST1042,Smartphone,Electronics,2,46590.21,0.1,3492.19,Central,Debit Card,Consumer,2025-08
+ORD10824,2025-04-15,CUST1149,Smartphone,Electronics,3,93542.83,0.05,19811.48,West,Cash on Delivery,Corporate,2025-04
+ORD10825,2025-12-15,CUST1024,Dinner Set,Home & Kitchen,1,2102.3,0.1,461.8,West,Net Banking,Consumer,2025-12
+ORD10826,2025-06-24,CUST1165,Smartphone,Electronics,1,42599.62,0.0,10772.62,North,Credit Card,Corporate,2025-06
+ORD10827,2024-07-05,CUST1234,Desk,Furniture,5,55588.86,0.1,3310.16,West,Credit Card,Corporate,2024-07
+ORD10828,2024-04-15,CUST1130,Coffee Table,Furniture,3,40961.24,0.05,7557.7,North,Cash on Delivery,Small Business,2024-04
+ORD10829,2024-12-21,CUST1124,Sofa,Furniture,1,28295.04,0.15,2290.0,Central,Cash on Delivery,Consumer,2024-12
+ORD10830,2025-12-13,CUST1134,Sofa,Furniture,2,59058.08,0.15,11746.99,East,Net Banking,Consumer,2025-12
+ORD10831,2024-07-10,CUST1218,Coffee Maker,Home & Kitchen,3,10547.08,0.1,548.78,Central,Net Banking,Consumer,2024-07
+ORD10832,2024-07-20,CUST1152,Smartphone,Electronics,4,235284.7,0.0,19341.03,West,Net Banking,Consumer,2024-07
+ORD10833,2025-07-23,CUST1211,Jacket,Clothing,3,5754.58,0.05,524.06,North,Cash on Delivery,Small Business,2025-07
+ORD10834,2025-09-14,CUST1015,Desk,Furniture,1,13249.78,0.15,1514.15,East,UPI,Consumer,2025-09
+ORD10835,2024-08-23,CUST1025,Sofa,Furniture,1,18124.44,0.1,1447.09,East,UPI,Corporate,2024-08
+ORD10836,2025-11-30,CUST1070,Smartphone,Electronics,4,279816.09,0.0,55861.78,Central,Credit Card,Consumer,2025-11
+ORD10837,2025-07-13,CUST1085,Sneakers,Clothing,5,21355.04,0.15,1989.24,West,Cash on Delivery,Corporate,2025-07
+ORD10838,2025-06-24,CUST1127,Mixer,Home & Kitchen,3,9707.16,0.05,2037.13,South,Credit Card,Corporate,2025-06
+ORD10839,2024-11-12,CUST1148,Desk,Furniture,5,60256.24,0.1,6518.95,South,UPI,Corporate,2024-11
+ORD10840,2024-03-05,CUST1077,Sneakers,Clothing,2,13439.83,0.05,1734.97,North,Net Banking,Small Business,2024-03
+ORD10841,2025-10-12,CUST1028,Cookware Set,Home & Kitchen,5,20186.47,0.0,3741.83,South,Debit Card,Consumer,2025-10
+ORD10842,2025-12-09,CUST1198,Cookware Set,Home & Kitchen,2,13456.86,0.15,1890.26,North,Debit Card,Consumer,2025-12
+ORD10843,2025-01-21,CUST1009,Smartphone,Electronics,4,70527.98,0.1,16373.06,West,Credit Card,Corporate,2025-01
+ORD10844,2024-04-15,CUST1144,T-Shirt,Clothing,2,2552.21,0.15,170.87,West,UPI,Consumer,2024-04
+ORD10845,2024-11-25,CUST1046,Bookshelf,Furniture,5,67348.03,0.05,8562.55,Central,Credit Card,Small Business,2024-11
+ORD10846,2024-06-26,CUST1074,Dress,Clothing,3,4809.45,0.0,1315.89,South,Credit Card,Corporate,2024-06
+ORD10847,2024-11-21,CUST1078,Sofa,Furniture,2,56799.81,0.05,9315.27,West,Credit Card,Small Business,2024-11
+ORD10848,2025-04-21,CUST1075,Mixer,Home & Kitchen,3,11790.04,0.15,369.97,North,Debit Card,Small Business,2025-04
+ORD10849,2025-06-08,CUST1217,Coffee Maker,Home & Kitchen,2,22994.61,0.1,2429.91,South,Credit Card,Consumer,2025-06
+ORD10850,2025-04-26,CUST1200,Jacket,Clothing,5,20319.13,0.1,2281.06,East,UPI,Corporate,2025-04
+ORD10851,2024-11-25,CUST1183,Office Chair,Furniture,2,14220.31,0.05,3070.83,West,Debit Card,Corporate,2024-11
+ORD10852,2025-03-25,CUST1075,Coffee Table,Furniture,4,15459.85,0.05,1428.18,Central,UPI,Small Business,2025-03
+ORD10853,2024-04-13,CUST1170,Vacuum Cleaner,Home & Kitchen,2,33294.63,0.05,2824.29,South,Credit Card,Corporate,2024-04
+ORD10854,2025-04-09,CUST1228,Coffee Maker,Home & Kitchen,3,37922.38,0.05,2767.17,North,Debit Card,Consumer,2025-04
+ORD10855,2024-04-19,CUST1203,Jeans,Clothing,3,8277.75,0.2,1156.33,West,Cash on Delivery,Small Business,2024-04
+ORD10856,2025-03-11,CUST1084,Jeans,Clothing,4,8892.02,0.15,550.72,West,Cash on Delivery,Small Business,2025-03
+ORD10857,2025-02-13,CUST1102,Jacket,Clothing,4,19011.22,0.1,3509.74,South,Net Banking,Small Business,2025-02
+ORD10858,2024-09-01,CUST1066,Coffee Maker,Home & Kitchen,1,3459.43,0.05,435.72,South,Net Banking,Corporate,2024-09
+ORD10859,2025-06-28,CUST1145,Sofa,Furniture,5,270109.23,0.0,25519.35,Central,Debit Card,Small Business,2025-06
+ORD10860,2024-01-03,CUST1125,Mixer,Home & Kitchen,1,6505.72,0.05,987.92,West,Cash on Delivery,Corporate,2024-01
+ORD10861,2024-11-02,CUST1246,Mixer,Home & Kitchen,1,4297.54,0.1,1015.06,North,Debit Card,Small Business,2024-11
+ORD10862,2024-09-27,CUST1244,Vacuum Cleaner,Home & Kitchen,1,8051.42,0.15,888.6,South,UPI,Corporate,2024-09
+ORD10863,2024-03-06,CUST1150,Jeans,Clothing,1,2092.76,0.05,186.24,West,UPI,Consumer,2024-03
+ORD10864,2025-06-03,CUST1016,Sneakers,Clothing,1,3628.39,0.05,538.42,Central,Cash on Delivery,Consumer,2025-06
+ORD10865,2025-12-22,CUST1239,Dress,Clothing,3,7575.88,0.0,2012.92,North,Credit Card,Small Business,2025-12
+ORD10866,2025-09-16,CUST1133,Coffee Table,Furniture,1,8838.68,0.0,1037.26,East,UPI,Consumer,2025-09
+ORD10867,2025-10-04,CUST1073,Dress,Clothing,5,16137.53,0.0,3472.45,South,UPI,Small Business,2025-10
+ORD10868,2024-02-21,CUST1209,Smartphone,Electronics,3,135479.91,0.15,10265.3,West,UPI,Corporate,2024-02
+ORD10869,2024-07-14,CUST1161,Coffee Maker,Home & Kitchen,5,62559.75,0.0,14172.29,West,Debit Card,Consumer,2024-07
+ORD10870,2025-12-02,CUST1146,Coffee Table,Furniture,1,7250.02,0.05,1705.1,West,Net Banking,Small Business,2025-12
+ORD10871,2024-05-05,CUST1050,Dinner Set,Home & Kitchen,5,14074.81,0.05,2698.27,North,Debit Card,Consumer,2024-05
+ORD10872,2025-09-08,CUST1227,Sneakers,Clothing,1,2918.55,0.05,666.56,East,UPI,Corporate,2025-09
+ORD10873,2025-11-28,CUST1089,Vacuum Cleaner,Home & Kitchen,2,36635.14,0.0,9522.3,South,Cash on Delivery,Corporate,2025-11
+ORD10874,2024-03-14,CUST1099,Dress,Clothing,3,9928.37,0.05,1101.64,North,Cash on Delivery,Small Business,2024-03
+ORD10875,2025-01-18,CUST1063,Smartwatch,Electronics,5,109762.37,0.1,8948.38,North,UPI,Corporate,2025-01
+ORD10876,2025-01-14,CUST1147,Cookware Set,Home & Kitchen,4,7873.56,0.05,1254.55,Central,Debit Card,Small Business,2025-01
+ORD10877,2024-01-28,CUST1065,Dress,Clothing,3,4032.93,0.0,1067.29,North,Cash on Delivery,Corporate,2024-01
+ORD10878,2025-08-04,CUST1104,Tablet,Electronics,2,78161.16,0.1,7822.84,West,Net Banking,Corporate,2025-08
+ORD10879,2024-04-14,CUST1010,Jeans,Clothing,4,13266.47,0.05,2118.77,South,Net Banking,Small Business,2024-04
+ORD10880,2024-04-10,CUST1056,Tablet,Electronics,2,84116.52,0.1,6450.94,West,Cash on Delivery,Small Business,2024-04
+ORD10881,2024-11-12,CUST1168,Sofa,Furniture,5,69686.67,0.1,15783.52,West,Debit Card,Corporate,2024-11
+ORD10882,2025-04-10,CUST1071,Laptop,Electronics,1,45762.19,0.05,4437.55,South,Credit Card,Corporate,2025-04
+ORD10883,2024-09-25,CUST1186,Desk,Furniture,2,33202.14,0.2,1643.17,East,Debit Card,Consumer,2024-09
+ORD10884,2025-05-24,CUST1109,Dinner Set,Home & Kitchen,1,1579.69,0.1,309.24,Central,UPI,Small Business,2025-05
+ORD10885,2025-08-12,CUST1147,Laptop,Electronics,5,237008.26,0.15,19332.7,East,Cash on Delivery,Consumer,2025-08
+ORD10886,2024-03-13,CUST1224,Tablet,Electronics,2,67120.32,0.15,8552.02,East,Net Banking,Small Business,2024-03
+ORD10887,2024-03-16,CUST1051,Office Chair,Furniture,2,29662.07,0.0,5238.41,East,Net Banking,Small Business,2024-03
+ORD10888,2025-05-06,CUST1100,Coffee Maker,Home & Kitchen,5,16845.49,0.2,2764.14,South,Net Banking,Consumer,2025-05
+ORD10889,2025-02-12,CUST1223,Smartwatch,Electronics,5,55646.82,0.05,8881.21,East,Credit Card,Consumer,2025-02
+ORD10890,2024-09-13,CUST1189,Cookware Set,Home & Kitchen,3,12114.42,0.0,2804.31,East,Cash on Delivery,Consumer,2024-09
+ORD10891,2024-12-24,CUST1138,Tablet,Electronics,2,73163.31,0.1,12597.84,North,UPI,Small Business,2024-12
+ORD10892,2025-04-16,CUST1226,Tablet,Electronics,3,57315.31,0.05,12691.48,North,Net Banking,Corporate,2025-04
+ORD10893,2024-08-31,CUST1071,Office Chair,Furniture,3,40935.4,0.1,7693.42,East,UPI,Small Business,2024-08
+ORD10894,2024-08-08,CUST1073,Sneakers,Clothing,4,17175.41,0.05,4148.15,South,Cash on Delivery,Consumer,2024-08
+ORD10895,2024-05-03,CUST1010,Sneakers,Clothing,3,11783.03,0.0,1985.19,North,Debit Card,Small Business,2024-05
+ORD10896,2025-12-18,CUST1064,Headphones,Electronics,2,14712.99,0.15,3253.37,West,Credit Card,Small Business,2025-12
+ORD10897,2024-03-05,CUST1120,Tablet,Electronics,3,33864.98,0.05,5742.63,West,Net Banking,Consumer,2024-03
+ORD10898,2025-11-06,CUST1056,Laptop,Electronics,3,235109.14,0.05,40666.26,South,Net Banking,Consumer,2025-11
+ORD10899,2025-07-21,CUST1031,Sofa,Furniture,1,23879.84,0.1,1076.51,Central,Debit Card,Corporate,2025-07
+ORD10900,2024-08-13,CUST1064,Dinner Set,Home & Kitchen,2,7916.77,0.05,2021.02,South,Credit Card,Corporate,2024-08
+ORD10901,2024-02-07,CUST1025,Cookware Set,Home & Kitchen,4,14999.61,0.15,3390.21,South,Net Banking,Small Business,2024-02
+ORD10902,2024-11-23,CUST1177,Laptop,Electronics,1,61863.59,0.1,9525.53,North,Cash on Delivery,Consumer,2024-11
+ORD10903,2025-10-04,CUST1049,Office Chair,Furniture,1,5741.72,0.1,933.24,East,Cash on Delivery,Small Business,2025-10
+ORD10904,2025-07-14,CUST1076,Vacuum Cleaner,Home & Kitchen,1,13861.26,0.05,1627.88,West,Cash on Delivery,Corporate,2025-07
+ORD10905,2024-02-15,CUST1170,Headphones,Electronics,2,15049.95,0.15,507.83,North,Debit Card,Small Business,2024-02
+ORD10906,2024-03-05,CUST1088,Dinner Set,Home & Kitchen,5,7460.92,0.2,980.11,North,Cash on Delivery,Consumer,2024-03
+ORD10907,2025-06-26,CUST1219,Dress,Clothing,3,3937.78,0.1,698.24,West,UPI,Small Business,2025-06
+ORD10908,2025-10-08,CUST1004,Jacket,Clothing,5,10835.86,0.05,1184.48,East,Cash on Delivery,Small Business,2025-10
+ORD10909,2024-01-17,CUST1237,T-Shirt,Clothing,4,5872.66,0.15,572.35,East,Debit Card,Consumer,2024-01
+ORD10910,2025-09-16,CUST1035,Office Chair,Furniture,3,28356.52,0.15,3936.92,West,Net Banking,Corporate,2025-09
+ORD10911,2025-07-23,CUST1063,Smartwatch,Electronics,1,14218.19,0.2,702.68,West,UPI,Small Business,2025-07
+ORD10912,2024-07-07,CUST1208,Tablet,Electronics,5,84464.11,0.05,15062.14,East,Credit Card,Corporate,2024-07
+ORD10913,2025-04-16,CUST1195,Jeans,Clothing,2,3582.51,0.05,412.37,West,Net Banking,Small Business,2025-04
+ORD10914,2025-07-26,CUST1087,Desk,Furniture,5,38727.0,0.1,7768.21,South,Credit Card,Corporate,2025-07
+ORD10915,2025-11-18,CUST1126,T-Shirt,Clothing,3,2473.09,0.05,364.19,West,Net Banking,Small Business,2025-11
+ORD10916,2025-07-15,CUST1081,Mixer,Home & Kitchen,3,10181.22,0.0,2218.77,West,Net Banking,Small Business,2025-07
+ORD10917,2025-10-18,CUST1167,Smartwatch,Electronics,3,33711.18,0.2,1521.83,South,Cash on Delivery,Small Business,2025-10
+ORD10918,2024-06-19,CUST1180,Jacket,Clothing,5,15536.0,0.05,3108.47,East,Net Banking,Consumer,2024-06
+ORD10919,2025-09-19,CUST1051,Jeans,Clothing,5,7336.08,0.0,1545.18,Central,Cash on Delivery,Small Business,2025-09
+ORD10920,2024-05-08,CUST1035,Cookware Set,Home & Kitchen,2,14172.88,0.1,2525.0,Central,Credit Card,Small Business,2024-05
+ORD10921,2025-02-20,CUST1100,Jeans,Clothing,3,9416.35,0.0,1181.82,Central,Net Banking,Corporate,2025-02
+ORD10922,2025-01-21,CUST1215,Smartwatch,Electronics,2,22753.6,0.1,2569.61,Central,UPI,Small Business,2025-01
+ORD10923,2024-05-01,CUST1227,Smartwatch,Electronics,3,51430.89,0.0,13296.03,East,UPI,Consumer,2024-05
+ORD10924,2024-05-26,CUST1174,Dress,Clothing,3,6568.52,0.05,706.39,North,UPI,Consumer,2024-05
+ORD10925,2024-02-24,CUST1051,Sneakers,Clothing,1,7019.52,0.05,1613.25,North,UPI,Consumer,2024-02
+ORD10926,2025-07-17,CUST1138,Tablet,Electronics,1,10381.1,0.1,1918.08,South,UPI,Small Business,2025-07
+ORD10927,2025-04-11,CUST1087,Jacket,Clothing,2,8467.4,0.0,1905.97,Central,Net Banking,Consumer,2025-04
+ORD10928,2024-11-22,CUST1152,Smartphone,Electronics,5,145647.99,0.2,27200.11,Central,Net Banking,Small Business,2024-11
+ORD10929,2025-09-28,CUST1200,Vacuum Cleaner,Home & Kitchen,5,40954.52,0.0,10241.23,West,Cash on Delivery,Corporate,2025-09
+ORD10930,2024-02-08,CUST1054,Tablet,Electronics,5,63765.11,0.15,4626.03,South,UPI,Consumer,2024-02
+ORD10931,2024-08-05,CUST1087,Bookshelf,Furniture,5,61954.89,0.05,15787.37,South,Cash on Delivery,Corporate,2024-08
+ORD10932,2025-10-10,CUST1106,Jeans,Clothing,1,2921.23,0.0,449.51,East,Credit Card,Corporate,2025-10
+ORD10933,2025-12-11,CUST1112,Headphones,Electronics,2,16123.21,0.1,2790.87,Central,Debit Card,Consumer,2025-12
+ORD10934,2024-06-15,CUST1128,Dress,Clothing,1,1500.09,0.15,251.65,West,Credit Card,Consumer,2024-06
+ORD10935,2025-05-04,CUST1233,Sofa,Furniture,1,28158.68,0.0,5580.58,South,Net Banking,Corporate,2025-05
+ORD10936,2024-11-02,CUST1082,Cookware Set,Home & Kitchen,4,28003.26,0.15,4712.59,South,Cash on Delivery,Consumer,2024-11
+ORD10937,2025-10-01,CUST1218,Tablet,Electronics,1,25185.56,0.1,2307.22,East,Net Banking,Small Business,2025-10
+ORD10938,2025-06-27,CUST1057,Laptop,Electronics,5,247223.41,0.15,52281.37,West,Credit Card,Small Business,2025-06
+ORD10939,2025-12-02,CUST1068,Dinner Set,Home & Kitchen,1,4034.38,0.1,188.29,East,Cash on Delivery,Consumer,2025-12
+ORD10940,2024-10-04,CUST1009,T-Shirt,Clothing,4,6089.89,0.1,726.04,North,UPI,Small Business,2024-10
+ORD10941,2024-05-02,CUST1033,Cookware Set,Home & Kitchen,5,28090.74,0.05,5860.73,North,Cash on Delivery,Corporate,2024-05
+ORD10942,2024-12-04,CUST1182,Sofa,Furniture,3,134639.8,0.15,30565.46,Central,Debit Card,Corporate,2024-12
+ORD10943,2025-06-28,CUST1111,Tablet,Electronics,3,66549.04,0.0,13046.65,South,Net Banking,Consumer,2025-06
+ORD10944,2025-01-02,CUST1089,Desk,Furniture,1,10382.26,0.0,1480.89,East,Cash on Delivery,Consumer,2025-01
+ORD10945,2025-11-26,CUST1005,Mixer,Home & Kitchen,5,11113.13,0.2,1084.72,West,UPI,Small Business,2025-11
+ORD10946,2025-12-22,CUST1178,Headphones,Electronics,2,9158.31,0.05,839.02,Central,Debit Card,Consumer,2025-12
+ORD10947,2025-08-28,CUST1242,Cookware Set,Home & Kitchen,3,15857.32,0.15,3235.79,Central,Net Banking,Small Business,2025-08
+ORD10948,2024-11-12,CUST1086,Coffee Table,Furniture,1,9785.32,0.05,1125.69,North,Cash on Delivery,Consumer,2024-11
+ORD10949,2025-10-09,CUST1059,Sofa,Furniture,2,91689.65,0.0,8678.34,North,UPI,Consumer,2025-10
+ORD10950,2025-12-28,CUST1069,Jacket,Clothing,1,5045.79,0.1,265.77,Central,UPI,Corporate,2025-12
+ORD10951,2024-10-19,CUST1207,Sofa,Furniture,3,122053.42,0.1,22404.16,Central,Net Banking,Consumer,2024-10
+ORD10952,2025-06-05,CUST1159,Dress,Clothing,3,10931.47,0.2,1230.02,North,Net Banking,Consumer,2025-06
+ORD10953,2024-01-15,CUST1232,Jacket,Clothing,3,10003.49,0.0,1959.95,East,Net Banking,Corporate,2024-01
+ORD10954,2025-03-24,CUST1157,Desk,Furniture,3,33918.25,0.05,4197.31,South,Cash on Delivery,Consumer,2025-03
+ORD10955,2025-09-18,CUST1109,Coffee Maker,Home & Kitchen,3,32615.14,0.2,4749.56,South,Cash on Delivery,Consumer,2025-09
+ORD10956,2024-04-13,CUST1196,Dinner Set,Home & Kitchen,5,23000.84,0.15,3598.34,West,Debit Card,Small Business,2024-04
+ORD10957,2024-11-11,CUST1046,Smartwatch,Electronics,1,13289.18,0.0,2037.9,South,Net Banking,Small Business,2024-11
+ORD10958,2024-05-03,CUST1019,Office Chair,Furniture,5,76455.0,0.1,4276.66,North,Net Banking,Corporate,2024-05
+ORD10959,2024-07-06,CUST1008,Bookshelf,Furniture,3,9875.1,0.1,1358.2,West,Debit Card,Consumer,2024-07
+ORD10960,2025-06-23,CUST1072,Smartphone,Electronics,5,68317.3,0.2,3534.08,West,Net Banking,Corporate,2025-06
+ORD10961,2024-07-07,CUST1066,Coffee Maker,Home & Kitchen,1,8132.66,0.05,583.82,South,UPI,Consumer,2024-07
+ORD10962,2024-06-18,CUST1061,Jeans,Clothing,1,2365.27,0.15,310.75,North,Net Banking,Corporate,2024-06
+ORD10963,2025-07-22,CUST1199,Office Chair,Furniture,5,58297.6,0.05,11960.59,North,Credit Card,Corporate,2025-07
+ORD10964,2025-05-31,CUST1250,Coffee Maker,Home & Kitchen,5,18000.25,0.15,1569.79,East,Credit Card,Small Business,2025-05
+ORD10965,2025-12-10,CUST1072,Tablet,Electronics,3,120076.72,0.05,29902.49,West,UPI,Small Business,2025-12
+ORD10966,2025-06-16,CUST1001,Bookshelf,Furniture,3,16635.15,0.15,2121.97,East,Debit Card,Consumer,2025-06
+ORD10967,2024-03-10,CUST1198,Laptop,Electronics,3,154319.84,0.2,7821.33,North,Cash on Delivery,Small Business,2024-03
+ORD10968,2024-11-20,CUST1101,Laptop,Electronics,5,186807.62,0.2,13645.05,West,Cash on Delivery,Corporate,2024-11
+ORD10969,2025-02-05,CUST1225,Vacuum Cleaner,Home & Kitchen,3,26562.85,0.0,4330.88,North,Net Banking,Small Business,2025-02
+ORD10970,2025-06-13,CUST1145,Smartphone,Electronics,5,332755.82,0.0,68616.52,South,Credit Card,Corporate,2025-06
+ORD10971,2024-01-25,CUST1176,Headphones,Electronics,3,31272.09,0.0,5234.07,West,Credit Card,Small Business,2024-01
+ORD10972,2024-03-26,CUST1062,Smartwatch,Electronics,5,16523.7,0.0,2827.74,North,UPI,Corporate,2024-03
+ORD10973,2025-12-17,CUST1128,Headphones,Electronics,3,17503.76,0.0,3781.64,East,Credit Card,Small Business,2025-12
+ORD10974,2024-10-22,CUST1211,Jacket,Clothing,2,3722.76,0.1,755.91,East,Net Banking,Corporate,2024-10
+ORD10975,2025-05-17,CUST1122,Coffee Table,Furniture,5,43862.94,0.1,9710.41,South,Net Banking,Consumer,2025-05
+ORD10976,2025-09-30,CUST1201,Office Chair,Furniture,4,39481.76,0.0,5889.32,South,Debit Card,Small Business,2025-09
+ORD10977,2025-01-04,CUST1112,Sofa,Furniture,1,26815.36,0.1,4122.03,West,Cash on Delivery,Consumer,2025-01
+ORD10978,2024-04-01,CUST1227,Dinner Set,Home & Kitchen,2,7197.09,0.05,1240.95,Central,Debit Card,Small Business,2024-04
+ORD10979,2024-06-11,CUST1116,T-Shirt,Clothing,5,8210.17,0.05,760.25,Central,Debit Card,Small Business,2024-06
+ORD10980,2024-11-02,CUST1083,Office Chair,Furniture,5,48347.61,0.15,6909.07,Central,Cash on Delivery,Consumer,2024-11
+ORD10981,2025-04-08,CUST1235,Coffee Maker,Home & Kitchen,1,5707.5,0.15,256.92,East,Debit Card,Small Business,2025-04
+ORD10982,2025-03-04,CUST1235,Laptop,Electronics,1,75587.66,0.0,16335.75,Central,Cash on Delivery,Corporate,2025-03
+ORD10983,2024-03-07,CUST1129,Laptop,Electronics,4,245597.8,0.05,30778.8,South,Debit Card,Consumer,2024-03
+ORD10984,2025-09-12,CUST1120,Dress,Clothing,4,5307.92,0.15,962.59,North,Debit Card,Small Business,2025-09
+ORD10985,2025-05-11,CUST1184,Jacket,Clothing,2,8867.35,0.1,770.63,West,Net Banking,Corporate,2025-05
+ORD10986,2025-10-27,CUST1207,Jeans,Clothing,3,8197.75,0.05,2070.28,East,Credit Card,Small Business,2025-10
+ORD10987,2025-06-19,CUST1244,Desk,Furniture,2,16499.51,0.15,2389.0,West,Net Banking,Consumer,2025-06
+ORD10988,2024-09-15,CUST1122,Coffee Maker,Home & Kitchen,3,41223.6,0.0,5435.05,East,Net Banking,Consumer,2024-09
+ORD10989,2024-07-15,CUST1221,Sofa,Furniture,2,93263.6,0.05,20839.3,East,Debit Card,Small Business,2024-07
+ORD10990,2024-03-01,CUST1182,Bookshelf,Furniture,2,12761.83,0.05,2938.98,Central,UPI,Corporate,2024-03
+ORD10991,2024-12-01,CUST1179,Jeans,Clothing,2,5199.48,0.0,700.02,West,UPI,Corporate,2024-12
+ORD10992,2024-06-02,CUST1248,Dinner Set,Home & Kitchen,2,9980.82,0.1,640.28,North,Cash on Delivery,Consumer,2024-06
+ORD10993,2024-08-28,CUST1141,Smartphone,Electronics,3,156670.71,0.0,33616.99,West,Debit Card,Corporate,2024-08
+ORD10994,2025-10-04,CUST1160,Bookshelf,Furniture,2,15621.4,0.1,1347.18,West,Credit Card,Consumer,2025-10
+ORD10995,2025-03-31,CUST1071,Sofa,Furniture,2,43101.46,0.15,3147.55,East,Cash on Delivery,Corporate,2025-03
+ORD10996,2024-03-22,CUST1088,Coffee Maker,Home & Kitchen,5,25277.21,0.15,4997.32,South,Debit Card,Small Business,2024-03
+ORD10997,2025-05-22,CUST1033,Cookware Set,Home & Kitchen,2,11311.02,0.0,2499.88,Central,Debit Card,Consumer,2025-05
+ORD10998,2024-01-12,CUST1063,Bookshelf,Furniture,1,11531.86,0.0,2550.58,Central,Cash on Delivery,Consumer,2024-01
+ORD10999,2024-11-19,CUST1180,Coffee Maker,Home & Kitchen,4,25328.71,0.1,2800.2,West,Debit Card,Consumer,2024-11
+ORD11000,2024-05-24,CUST1084,Tablet,Electronics,2,30638.24,0.05,3957.65,South,Credit Card,Small Business,2024-05
